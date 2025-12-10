@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login - IntelliClaim</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="auth-container">
+        <h2>Login to IntelliClaim</h2>
+
+        {% if message %}
+        <p class="error">{{ message }}</p>
+        {% endif %}
+
+        <form action="/login" method="POST">
+            <input type="email" name="email" placeholder="Enter Email" required>
+            <input type="password" name="password" placeholder="Enter Password" required>
+            <button type="submit" class="btn btn-primary">Login</button>
+        </form>
+
+        <p>Don't have an account?
+            <a href="/signup">Sign Up</a>
+        </p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IntelliClaim - Life Insurance Claim Portal</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>IntelliClaim</span>
+            </div>
+           <ul class="nav-menu">
+    <li><a href="/" class="active">Home</a></li>
+    <li><a href="#">Claims</a></li>
+    <li><a href="#">Support</a></li>
+    <li><a href="#">Contact</a></li>
+
+    {% if session.get('customer_id') %}
+        <li><a href="#">Hi, {{ session.get('customer_name') }}</a></li>
+        <li><a href="/logout">Logout</a></li>
+    {% else %}
+        <li><a href="/login">Login</a></li>
+        <li><a href="/signup">Signup</a></li>
+    {% endif %}
+</ul>
+        </div>
+    </nav>
+
+    <div class="hero-section">
+        <div class="hero-content">
+            <h1 class="hero-title">Life Insurance Claim Automation</h1>
+            <p class="hero-subtitle">Fast, Secure, and Intelligent Claim Processing</p>
+            <div class="hero-badges">
+                <div class="badge"><i class="fas fa-bolt"></i> Instant Processing</div>
+                <div class="badge"><i class="fas fa-shield-check"></i> Secure & Encrypted</div>
+                <div class="badge"><i class="fas fa-robot"></i> AI-Powered</div>
+            </div>
+        </div>
+        <div class="hero-graphics">
+            <div class="float-card card-1"></div>
+            <div class="float-card card-2"></div>
+            <div class="float-card card-3"></div>
+        </div>
+    </div>
+
+    <div class="container">
+        {% if not data %}
+        <div class="upload-section">
+            <div class="section-header">
+                <div class="icon-wrapper">
+                    <i class="fas fa-cloud-upload-alt"></i>
+                </div>
+                <h2>Submit Your Claim</h2>
+                <p>Upload your claim document for instant verification and processing</p>
+            </div>
+
+            <form action="/upload" method="post" enctype="multipart/form-data" class="upload-form" id="claimForm">
+                <div class="file-upload-wrapper">
+                    <div class="file-upload-area" id="fileUploadArea">
+                        <i class="fas fa-file-upload"></i>
+                        <h3>Drag & Drop your document</h3>
+                        <p>or click to browse</p>
+                        <input type="file" name="document" id="fileInput" required>
+                        <span class="file-name" id="fileName"></span>
+                    </div>
+                    <div class="supported-formats">
+                        <i class="fas fa-info-circle"></i>
+                        <span>Supported formats: PDF, JPG, PNG (Max 10MB)</span>
+                    </div>
+                </div>
+                <button class="btn btn-primary" type="submit">
+                    <i class="fas fa-check-circle"></i>
+                    Upload & Verify Claim
+                </button>
+            </form>
+
+            <div id="loadingSpinner" style="display: none; text-align: center; padding: 2rem;">
+                <div class="spinner-container">
+                    <i class="fas fa-spinner fa-spin" style="font-size: 3rem; color: var(--primary-color);"></i>
+                </div>
+                <p style="color: var(--dark); margin-top: 1rem; font-size: 1.2rem; font-weight: 600;">Analyzing document, please wait...</p>
+            </div>
+        </div>
+        {% endif %}
+
+        {% if data %}
+        <div class="result-section">
+            <div class="result-header">
+                <i class="fas fa-check-circle success-icon"></i>
+                <h3>Claim Verified Successfully</h3>
+                <p class="result-subtitle">Your claim has been processed and verified</p>
+            </div>
+            
+            <div class="result-grid">
+                <div class="info-card">
+                    <div class="info-icon policy-icon">
+                        <i class="fas fa-file-contract"></i>
+                    </div>
+                    <div class="info-content">
+                        <span class="info-label">Policy Number</span>
+                        <span class="info-value">{{ data.policy_number }}</span>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon customer-icon">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="info-content">
+                        <span class="info-label">Customer Name</span>
+                        <span class="info-value">{{ data.customer_name }}</span>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon amount-icon">
+                        <i class="fas fa-rupee-sign"></i>
+                    </div>
+                    <div class="info-content">
+                        <span class="info-label">Claim Amount</span>
+                        <span class="info-value">{{ data.claim_amount }}</span>
+                    </div>
+                </div>
+
+                <div class="info-card status-card">
+                    <div class="info-icon status-icon">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <div class="info-content">
+                        <span class="info-label">Status</span>
+                        <span class="info-value status-badge status-{{ status|lower }}">{{ status }}</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI Predicted Claim Decision -->
+            <div class="info-card ai-status-card">
+                <div class="info-icon ai-icon">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div class="info-content">
+                    <span class="info-label">AI Predicted Decision</span>
+                    <span class="info-value status-badge status-{{ ml_status|lower }}">{{ ml_status }}</span>
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <a href="/download/{{ data.policy_number }}" class="btn btn-download">
+                    <i class="fas fa-download"></i>
+                    Download Claim Report
+                </a>
+            </div>
+        </div>
+
+        <!-- Final Hybrid Decision -->
+{% if final_decision %}
+<div class="info-card final-status-card">
+    <div class="info-icon status-icon">
+        <i class="fas fa-gavel"></i>
+    </div>
+    <div class="info-content">
+        <span class="info-label">Final Decision</span>
+        <span class="info-value status-badge">
+            {{ final_decision }}
+        </span>
+    </div>
+</div>
+{% endif %}
+
+        {% endif %}
+
+        {% if recent %}
+        <div class="recent-section">
+            <div class="section-header">
+                <div class="icon-wrapper">
+                    <i class="fas fa-history"></i>
+                </div>
+                <h3>Recent Claims History</h3>
+                <p>Track all your recent claim submissions</p>
+            </div>
+            
+            <div class="table-wrapper">
+                <table class="claims-table">
+                    <thead>
+                        <tr>
+                            <th><i class="fas fa-hashtag"></i> Policy Number</th>
+                            <th><i class="fas fa-rupee-sign"></i> Claim Amount</th>
+                            <th><i class="fas fa-info-circle"></i> Final Decision</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for r in recent %}
+                        <tr>
+                            <td><span class="policy-number">{{r[0]}}</span></td>
+                            <td><span class="amount">₹ {{r[1]}}</span></td>
+                            <td><span class="status-pill status-{{ r[2]|lower|replace(' ', '-') }}">{{ r[2] }}</span></td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        {% endif %}
+    </div>
+
+    <div class="chatbot-widget">
+        <div id="chatIcon" class="chat-icon">
+            <i class="fas fa-comment-dots"></i>
+            <span class="chat-badge">AI</span>
+        </div>
+        <div id="chatWindow" class="chat-window">
+            <div class="chat-header">
+                <i class="fas fa-robot"></i>
+                <span>IntelliClaim Support</span>
+            </div>
+            <div class="chat-body" id="chatBody">
+                <div class="chat-message bot">Hello! How can I help you today?</div>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="chatInput" placeholder="Type a message...">
+                <button id="sendBtn"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4><i class="fas fa-shield-alt"></i> IntelliClaim</h4>
+                <p>Revolutionizing insurance claim processing with AI-powered automation.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p><i class="fas fa-envelope"></i> support@intelliclaim.com</p>
+                <p><i class="fas fa-phone"></i> 1800-180-1008</p>
+                <p><i class="fas fa-map-marker-alt"></i> Dehradun, India</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 IntelliClaim. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const fileInput = document.getElementById('fileInput');
+        const fileUploadArea = document.getElementById('fileUploadArea');
+        const fileName = document.getElementById('fileName');
+
+        if (fileUploadArea) {
+            fileUploadArea.addEventListener('click', () => fileInput.click());
+
+            fileInput.addEventListener('change', (e) => {
+                if (e.target.files.length > 0) {
+                    fileName.textContent = e.target.files[0].name;
+                    fileUploadArea.classList.add('file-selected');
+                }
+            });
+
+            fileUploadArea.addEventListener('dragover', (e) => {
+                e.preventDefault();
+                fileUploadArea.classList.add('drag-over');
+            });
+
+            fileUploadArea.addEventListener('dragleave', () => {
+                fileUploadArea.classList.remove('drag-over');
+            });
+
+            fileUploadArea.addEventListener('drop', (e) => {
+                e.preventDefault();
+                fileUploadArea.classList.remove('drag-over');
+                if (e.dataTransfer.files.length > 0) {
+                    fileInput.files = e.dataTransfer.files;
+                    fileName.textContent = e.dataTransfer.files[0].name;
+                    fileUploadArea.classList.add('file-selected');
+                }
+            });
+
+            const claimForm = document.getElementById('claimForm');
+            const uploadFormContainer = document.querySelector('.upload-form');
+            const loadingSpinner = document.getElementById('loadingSpinner');
+
+            claimForm.addEventListener('submit', () => {
+                if (fileInput.files.length > 0) {
+                    uploadFormContainer.style.display = 'none';
+                    loadingSpinner.style.display = 'block';
+                }
+            });
+        }
+        
+    const chatIcon = document.getElementById('chatIcon');
+const chatWindow = document.getElementById('chatWindow');
+const chatInput = document.getElementById('chatInput');
+const sendBtn = document.getElementById('sendBtn');
+const chatBody = document.getElementById('chatBody');
+
+// Toggle chat window
+chatIcon.addEventListener('click', () => {
+    chatWindow.style.display = chatWindow.style.display === 'flex' ? 'none' : 'flex';
+});
+
+// keep a session id so Lex keeps context between messages
+if (!localStorage.getItem('lexSession')) {
+    localStorage.setItem('lexSession', 'sess-' + Date.now());
+}
+const SESSION_ID = localStorage.getItem('lexSession');
+
+function appendMessage(text, sender, isTemporary=false) {
+    const messageDiv = document.createElement('div');
+    messageDiv.className = `chat-message ${sender}`;
+    messageDiv.textContent = text;
+    if (isTemporary) {
+        messageDiv.dataset.temp = "true"; // mark temporary bubble
+    }
+    chatBody.appendChild(messageDiv);
+    chatBody.scrollTop = chatBody.scrollHeight;
+    return messageDiv;
+}
+
+// call backend
+async function sendMessageToServer(messageText) {
+    try {
+        const res = await fetch('/api/chat', {
+            method: 'POST',
+            headers: {'Content-Type': 'application/json'},
+            body: JSON.stringify({ message: messageText, sessionId: SESSION_ID })
+        });
+        if (!res.ok) {
+            const t = await res.text();
+            throw new Error('Server error: ' + res.status + ' ' + t);
+        }
+        const data = await res.json();
+        return data.reply || "No reply from server.";
+    } catch (err) {
+        console.error('Chat error:', err);
+        return "Sorry, chat service is unavailable.";
+    }
+}
+
+let sendInProgress = false;
+async function onSendClick() {
+    const text = chatInput.value.trim();
+    if (!text || sendInProgress) return;
+    // show user message
+    appendMessage(text, 'user');
+    chatInput.value = '';
+
+    // show temporary typing indicator
+    const typingBubble = appendMessage('Typing...', 'bot', true);
+
+    sendInProgress = true;
+    const reply = await sendMessageToServer(text);
+    sendInProgress = false;
+
+    // remove typing bubble
+    if (typingBubble && typingBubble.dataset.temp) typingBubble.remove();
+
+    appendMessage(reply, 'bot');
+}
+
+sendBtn.addEventListener('click', onSendClick);
+chatInput.addEventListener('keypress', (e) => {
+    if (e.key === 'Enter') onSendClick();
+});
+</script>
+
+
+</body>
+</html>

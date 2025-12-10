@@ -1,0 +1,7 @@
+Flask
+mysql-connector-python
+pytesseract
+Pillow
+pdf2image
+opencv-python
+fpdf

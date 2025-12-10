@@ -1,0 +1,1001 @@
+Policy_Number,Customer_Age,Policy_Term_Years,Policy_Type,Sum_Assured,Claim_Amount,Premium_Payment_Status,Nominee_Relation,Medical_History_Score,Cause_of_Claim,Claim_Duration_Days,Documents_Submitted,Fraud_Flag,Claim_Status,Claim_Limit
+LIC49213,56,20,Life,1380887,2438229,Paid,Spouse,9,Critical Illness,19,Yes,0,Rejected,859936
+LIC97057,69,20,Life,4639850,3171881,Paid,Child,5,Accident,34,Yes,0,Approved,4368817
+LIC86450,46,10,Life,7736765,4904042,Paid,Spouse,6,Accident,45,Yes,0,Approved,5585666
+LIC19221,32,30,Life,2096220,2521378,Paid,Child,4,Natural Death,10,Yes,0,Rejected,1328608
+LIC87394,60,25,Life,3338744,3880121,Paid,Parent,6,Natural Death,54,Yes,0,Rejected,2168390
+LIC77654,25,15,Life,8735078,3612944,Unpaid,Child,8,Accident,5,Yes,0,Rejected,7664688
+LIC62971,38,10,Life,7135774,1403324,Paid,Child,3,Critical Illness,14,Yes,0,Approved,5206940
+LIC31335,56,10,Life,1567223,3422455,Paid,Spouse,5,Accident,22,Yes,0,Rejected,1506468
+LIC19330,36,15,Life,9643754,4318173,Paid,Parent,2,Natural Death,18,No,0,Rejected,7810756
+LIC20465,40,25,Life,2628081,919807,Paid,Child,2,Natural Death,16,No,0,Rejected,2186012
+LIC60501,28,10,Life,4473445,4446720,Paid,Spouse,7,Accident,18,Yes,0,Approved,4300027
+LIC32558,28,10,Life,3384790,4120028,Unpaid,Child,10,Natural Death,55,Yes,0,Pending,2498051
+LIC69921,41,30,Life,6881935,2714496,Paid,Spouse,10,Natural Death,51,Yes,0,Approved,4292282
+LIC50736,53,25,Life,6889142,2922176,Paid,Parent,10,Natural Death,45,Yes,0,Approved,5084342
+LIC44153,57,10,Life,9759047,1419277,Paid,Child,6,Natural Death,51,Yes,0,Approved,6317890
+LIC83882,41,25,Life,5190961,799971,Paid,Sibling,4,Accident,53,Yes,1,Rejected,4673716
+LIC25182,20,15,Life,3846804,2643659,Paid,Spouse,5,Accident,56,Yes,0,Approved,3375420
+LIC83409,39,20,Life,847296,4216233,Paid,Parent,1,Natural Death,35,Yes,0,Rejected,720736
+LIC13895,19,10,Life,1749302,4510276,Paid,Child,7,Natural Death,32,Yes,0,Rejected,1346481
+LIC34691,41,30,Life,3322951,4125837,Paid,Parent,8,Accident,14,Yes,0,Rejected,2573140
+LIC90235,61,15,Life,1000101,1392057,Paid,Spouse,9,Natural Death,17,Yes,0,Pending,623766
+LIC77167,47,25,Life,4300612,2283706,Unpaid,Child,8,Natural Death,20,Yes,0,Rejected,3553262
+LIC62579,55,15,Life,6077845,535757,Paid,Parent,5,Critical Illness,30,Yes,0,Approved,3796903
+LIC57820,19,10,Life,6214126,2104376,Paid,Spouse,3,Natural Death,25,Yes,1,Rejected,3695597
+LIC30459,38,25,Life,5438561,2329176,Paid,Spouse,10,Critical Illness,16,Yes,0,Approved,3721785
+LIC70517,50,20,Life,6539776,1235111,Paid,Child,9,Natural Death,32,Yes,0,Approved,3889264
+LIC70512,29,15,Life,9553526,2442919,Paid,Child,6,Natural Death,35,Yes,0,Approved,8126526
+LIC29798,39,10,Life,9085366,1550948,Unpaid,Spouse,5,Natural Death,47,Yes,0,Rejected,4774471
+LIC71202,61,30,Life,8321757,4157834,Paid,Spouse,3,Critical Illness,17,Yes,0,Approved,5400513
+LIC99776,42,25,Life,4842929,2458630,Paid,Spouse,6,Natural Death,9,Yes,0,Approved,2577257
+LIC53947,66,15,Life,8617233,1644918,Paid,Parent,3,Natural Death,17,No,0,Pending,5962736
+LIC18693,44,15,Life,3033552,4718170,Paid,Child,10,Critical Illness,54,Yes,0,Rejected,2329987
+LIC41919,59,20,Life,7576519,2752994,Paid,Parent,6,Natural Death,44,Yes,0,Approved,4232444
+LIC92501,45,20,Life,5901934,2754716,Paid,Sibling,4,Natural Death,48,No,0,Rejected,4870510
+LIC38981,33,30,Life,1476647,4952444,Paid,Child,2,Natural Death,40,Yes,0,Rejected,1096634
+LIC39517,32,30,Life,5616775,242512,Paid,Spouse,8,Accident,48,Yes,1,Rejected,5229258
+LIC71413,64,10,Life,8904813,3764379,Paid,Spouse,4,Natural Death,58,Yes,1,Rejected,5673792
+LIC69526,68,10,Life,3245315,4435724,Paid,Spouse,9,Natural Death,59,Yes,0,Rejected,2512646
+LIC15526,61,30,Life,3344480,4954948,Paid,Sibling,7,Natural Death,56,Yes,0,Rejected,1858294
+LIC70215,69,30,Life,3770834,1599420,Paid,Child,2,Natural Death,46,Yes,0,Approved,2720812
+LIC20981,20,25,Life,5028761,2125915,Unpaid,Spouse,4,Critical Illness,13,Yes,1,Rejected,4382995
+LIC76532,54,20,Life,4140285,3398924,Paid,Spouse,5,Critical Illness,31,Yes,0,Approved,3134175
+LIC83171,68,10,Life,7051803,3395647,Paid,Child,3,Accident,33,Yes,0,Approved,5105372
+LIC90650,24,20,Life,5942533,3950379,Paid,Child,9,Accident,27,Yes,0,Approved,5234205
+LIC94191,38,20,Life,7524222,3854409,Paid,Spouse,5,Accident,54,Yes,0,Approved,6627776
+LIC14946,26,30,Life,2827144,3014932,Paid,Sibling,2,Natural Death,56,Yes,0,Rejected,2233731
+LIC87664,56,25,Life,3025896,697341,Paid,Child,3,Accident,26,Yes,0,Approved,2876119
+LIC99093,35,15,Life,5136792,1570982,Paid,Spouse,9,Natural Death,59,Yes,1,Rejected,4310571
+LIC67691,21,25,Life,5076872,3379693,Unpaid,Parent,7,Natural Death,21,Yes,0,Rejected,4260289
+LIC67246,42,25,Life,2939956,4048422,Paid,Spouse,2,Accident,4,Yes,0,Rejected,2735516
+LIC21275,31,20,Life,2819980,1251838,Paid,Sibling,9,Natural Death,24,Yes,0,Approved,1500706
+LIC78697,67,25,Life,921384,2214563,Paid,Sibling,4,Critical Illness,22,Yes,0,Rejected,689269
+LIC33487,26,10,Life,9108385,4529825,Paid,Parent,9,Natural Death,35,Yes,0,Approved,7643358
+LIC40212,43,20,Life,7916220,3635681,Paid,Parent,2,Accident,10,Yes,0,Approved,5731193
+LIC18863,19,10,Life,3087698,4458285,Paid,Spouse,10,Natural Death,27,Yes,0,Rejected,1614450
+LIC92103,37,15,Life,2632593,2434291,Paid,Sibling,4,Accident,48,Yes,1,Rejected,1948068
+LIC52077,45,20,Life,4231464,2145588,Paid,Child,5,Accident,11,No,0,Rejected,4022014
+LIC94448,64,15,Life,3590742,2705982,Paid,Parent,2,Natural Death,36,Yes,0,Approved,1973370
+LIC85519,24,20,Life,8745106,4254955,Paid,Sibling,10,Natural Death,59,Yes,0,Approved,4806062
+LIC48333,61,30,Life,7557804,3294967,Paid,Sibling,1,Natural Death,25,Yes,0,Approved,3951714
+LIC73439,25,25,Life,6333066,3035696,Paid,Parent,7,Natural Death,7,Yes,1,Rejected,3480473
+LIC58329,64,30,Life,3087296,487625,Unpaid,Spouse,10,Accident,57,Yes,0,Rejected,2554496
+LIC81027,52,15,Life,6729845,3351106,Paid,Sibling,1,Critical Illness,27,No,0,Rejected,4189109
+LIC16550,31,25,Life,2936582,1422070,Paid,Child,8,Natural Death,10,Yes,0,Approved,1535437
+LIC88315,34,20,Life,8156056,2480721,Unpaid,Sibling,3,Accident,18,Yes,0,Rejected,6055381
+LIC53011,53,25,Life,1300500,2643726,Paid,Child,10,Critical Illness,56,Yes,0,Rejected,1084410
+LIC30307,67,10,Life,1776590,4068280,Paid,Spouse,6,Natural Death,50,Yes,0,Rejected,1155454
+LIC79112,57,25,Life,5794176,2592017,Paid,Spouse,7,Accident,47,Yes,0,Approved,5674187
+LIC52877,21,10,Life,2161977,4500252,Paid,Child,10,Accident,54,Yes,0,Pending,2058487
+LIC50302,19,25,Life,7249926,1620057,Paid,Parent,1,Natural Death,17,Yes,0,Approved,4715189
+LIC61255,23,10,Life,4232654,911069,Paid,Spouse,6,Natural Death,3,Yes,0,Approved,2332491
+LIC59587,59,15,Life,864468,906626,Paid,Child,7,Natural Death,24,Yes,0,Rejected,746785
+LIC76479,21,30,Life,6700242,2211352,Paid,Spouse,6,Critical Illness,5,Yes,0,Approved,6138142
+LIC33107,46,20,Life,8099963,156022,Unpaid,Parent,4,Critical Illness,40,Yes,0,Rejected,7526123
+LIC77792,35,25,Life,7178140,2849131,Paid,Child,1,Accident,56,Yes,0,Approved,5234793
+LIC28421,43,30,Life,9468720,3257796,Paid,Spouse,9,Natural Death,16,Yes,0,Approved,6453356
+LIC62365,61,20,Life,3237099,520529,Unpaid,Spouse,4,Natural Death,38,No,0,Rejected,2193140
+LIC58904,51,20,Life,5028426,3033516,Paid,Spouse,7,Natural Death,20,Yes,0,Approved,3624480
+LIC40171,27,10,Life,8300706,211445,Unpaid,Child,7,Natural Death,49,Yes,0,Rejected,6897422
+LIC55297,53,15,Life,2242823,3884242,Paid,Spouse,2,Accident,43,No,0,Rejected,2085475
+LIC48142,31,15,Life,1248173,3332831,Paid,Spouse,1,Critical Illness,20,Yes,0,Rejected,1051621
+LIC27887,48,30,Life,8579341,4468909,Paid,Sibling,8,Critical Illness,5,Yes,1,Rejected,7649299
+LIC60695,65,15,Life,6779137,734029,Paid,Parent,8,Accident,12,Yes,0,Approved,5413805
+LIC61667,32,25,Life,2112584,560370,Paid,Child,7,Natural Death,51,Yes,0,Approved,1633434
+LIC57045,25,15,Life,3977538,1802374,Unpaid,Sibling,8,Natural Death,41,Yes,0,Rejected,3436063
+LIC45879,31,30,Life,425049,4465276,Paid,Spouse,3,Natural Death,49,Yes,0,Rejected,306341
+LIC47091,40,15,Life,9905799,4049694,Paid,Child,2,Accident,3,Yes,0,Approved,9210843
+LIC14299,57,25,Life,947419,3358505,Unpaid,Child,7,Accident,29,Yes,0,Rejected,757915
+LIC59767,38,10,Life,9668532,258944,Paid,Child,8,Natural Death,59,Yes,0,Approved,8086501
+LIC38641,33,30,Life,5638684,2875494,Paid,Spouse,1,Natural Death,29,No,0,Rejected,3550800
+LIC37417,62,10,Life,6230489,1411303,Unpaid,Child,10,Natural Death,13,Yes,0,Rejected,3929820
+LIC10144,35,10,Life,5737803,4251765,Paid,Child,9,Natural Death,51,Yes,0,Approved,4862473
+LIC72754,64,10,Life,2580932,2944100,Paid,Parent,4,Natural Death,7,Yes,0,Rejected,1778351
+LIC13980,41,20,Life,1854753,4716805,Unpaid,Spouse,4,Natural Death,9,Yes,0,Rejected,1266337
+LIC66341,43,20,Life,8993380,1247162,Paid,Spouse,3,Natural Death,21,Yes,0,Approved,6140253
+LIC27262,42,10,Life,771107,1096161,Paid,Spouse,6,Critical Illness,59,Yes,0,Rejected,586155
+LIC28445,62,30,Life,2286213,4738482,Paid,Spouse,1,Natural Death,58,Yes,0,Rejected,1720984
+LIC52467,58,25,Life,3558509,1829685,Paid,Child,6,Natural Death,31,Yes,0,Approved,2759934
+LIC40843,46,25,Life,2979499,1947501,Unpaid,Spouse,2,Natural Death,17,Yes,0,Rejected,2052977
+LIC13619,32,15,Life,7513834,4804619,Paid,Parent,9,Natural Death,37,Yes,1,Rejected,5656162
+LIC28841,62,30,Life,9137492,723218,Paid,Spouse,2,Natural Death,49,Yes,0,Approved,6119348
+LIC16513,18,20,Life,2199254,3935250,Paid,Spouse,7,Natural Death,39,Yes,1,Rejected,1515361
+LIC91249,42,10,Life,5244842,653291,Paid,Child,1,Natural Death,57,Yes,0,Approved,2970468
+LIC12951,24,15,Life,9576079,4952059,Paid,Spouse,7,Natural Death,14,No,0,Rejected,7427084
+LIC63917,26,25,Life,4356532,2711198,Paid,Child,5,Accident,32,No,0,Rejected,3345715
+LIC79901,41,20,Life,6792910,2229431,Paid,Child,8,Natural Death,22,Yes,0,Approved,4644609
+LIC15555,18,20,Life,5761112,4259738,Paid,Spouse,4,Accident,39,Yes,0,Approved,4340895
+LIC42942,61,10,Life,5582858,769407,Paid,Spouse,10,Natural Death,5,Yes,0,Approved,3612206
+LIC31477,25,25,Life,5217650,2588143,Paid,Spouse,7,Natural Death,11,Yes,1,Rejected,3059782
+LIC15826,41,30,Life,7388238,387913,Paid,Spouse,6,Natural Death,43,Yes,0,Approved,5051661
+LIC10847,28,20,Life,8109699,3965770,Paid,Spouse,5,Natural Death,41,Yes,0,Approved,4755764
+LIC10210,68,10,Life,3817556,378821,Paid,Spouse,4,Critical Illness,28,Yes,0,Approved,2566739
+LIC42234,34,30,Life,458517,2230707,Paid,Spouse,7,Accident,4,Yes,0,Rejected,345484
+LIC76058,25,25,Life,9945741,1751243,Paid,Child,5,Critical Illness,25,Yes,0,Approved,7770827
+LIC64961,52,20,Life,6628540,3937008,Paid,Child,5,Critical Illness,25,Yes,0,Approved,4419540
+LIC49099,52,30,Life,905475,1862375,Paid,Child,1,Accident,23,Yes,0,Rejected,762836
+LIC74851,50,30,Life,9336621,3677447,Paid,Spouse,2,Natural Death,18,Yes,0,Approved,7236732
+LIC44832,22,30,Life,9840686,3665652,Paid,Spouse,5,Natural Death,11,Yes,0,Approved,5910771
+LIC95058,59,20,Life,4538843,118803,Paid,Parent,3,Critical Illness,15,Yes,0,Approved,3009109
+LIC60065,56,20,Life,624226,857744,Unpaid,Child,2,Accident,30,Yes,1,Rejected,470183
+LIC30256,58,15,Life,4317923,798736,Paid,Parent,4,Natural Death,29,Yes,0,Approved,2443967
+LIC14714,45,25,Life,5813201,749539,Paid,Spouse,4,Accident,53,No,0,Pending,4524092
+LIC85767,24,10,Life,6503745,295404,Unpaid,Child,4,Natural Death,54,Yes,1,Rejected,4099123
+LIC69792,26,30,Life,898956,67297,Paid,Child,4,Natural Death,19,Yes,0,Approved,513888
+LIC74446,25,15,Life,3603096,838443,Unpaid,Spouse,3,Natural Death,40,Yes,0,Rejected,2347913
+LIC18993,29,10,Life,6478602,3705074,Paid,Child,7,Accident,38,Yes,0,Approved,5180551
+LIC64952,51,15,Life,9343558,3315962,Paid,Child,9,Critical Illness,3,No,0,Rejected,7850303
+LIC25173,50,20,Life,6343326,4812606,Paid,Spouse,5,Natural Death,20,Yes,0,Approved,3615052
+LIC60447,65,30,Life,375211,3076394,Paid,Spouse,4,Natural Death,53,Yes,0,Rejected,244502
+LIC78762,40,10,Life,7719817,1277146,Paid,Parent,2,Natural Death,11,Yes,0,Approved,6662435
+LIC74821,41,10,Life,7612620,2930304,Paid,Sibling,2,Accident,15,Yes,0,Approved,6886909
+LIC45605,54,10,Life,4457950,1383572,Paid,Spouse,5,Natural Death,42,Yes,0,Approved,3801258
+LIC63166,52,10,Life,8854406,4755907,Paid,Spouse,7,Natural Death,57,Yes,1,Rejected,5683826
+LIC14158,61,10,Life,6248055,665863,Paid,Spouse,10,Natural Death,47,Yes,0,Approved,4846597
+LIC30611,57,15,Life,2083376,4751669,Paid,Child,10,Natural Death,17,Yes,0,Rejected,1187313
+LIC54543,39,30,Life,4091113,3815056,Unpaid,Spouse,9,Natural Death,45,Yes,0,Rejected,2338684
+LIC41362,44,20,Life,7220988,3375315,Paid,Sibling,7,Accident,46,Yes,0,Approved,6532611
+LIC98788,52,20,Life,8744291,878791,Paid,Spouse,5,Natural Death,48,Yes,1,Rejected,5190625
+LIC51437,18,20,Life,4930741,3870887,Paid,Spouse,10,Accident,6,Yes,0,Approved,4628862
+LIC97262,52,20,Life,5805126,2896274,Paid,Child,10,Natural Death,35,Yes,0,Approved,3627872
+LIC77688,54,15,Life,2106039,4889498,Paid,Parent,10,Natural Death,26,Yes,0,Rejected,1725602
+LIC74266,64,25,Life,1655465,4445564,Paid,Child,6,Natural Death,38,Yes,0,Rejected,1254572
+LIC61581,31,30,Life,9582778,426794,Paid,Child,3,Accident,53,Yes,0,Approved,7412506
+LIC72356,20,10,Life,411830,3928450,Paid,Sibling,5,Critical Illness,43,Yes,0,Rejected,339679
+LIC59813,18,25,Life,5639381,3083349,Paid,Spouse,8,Critical Illness,12,Yes,1,Rejected,3520362
+LIC90378,22,20,Life,6187029,1571466,Paid,Parent,1,Natural Death,38,Yes,0,Approved,3386519
+LIC31111,43,25,Life,6716616,2530252,Paid,Spouse,1,Natural Death,22,Yes,1,Rejected,5284206
+LIC42216,31,30,Life,3529049,832877,Paid,Parent,7,Accident,43,Yes,0,Approved,2582043
+LIC92443,56,10,Life,4955976,4952825,Paid,Child,5,Accident,47,Yes,0,Approved,3585953
+LIC74311,44,10,Life,9110606,3935180,Paid,Spouse,5,Natural Death,46,Yes,1,Rejected,5693607
+LIC14431,26,30,Life,7097673,3660793,Paid,Parent,1,Accident,13,Yes,1,Rejected,5490219
+LIC87027,32,30,Life,3946169,3349973,Paid,Spouse,9,Natural Death,14,Yes,0,Approved,2939812
+LIC23162,32,20,Life,6202296,3130977,Paid,Spouse,1,Natural Death,20,Yes,0,Approved,4700326
+LIC95841,43,10,Life,275388,2349899,Paid,Child,5,Natural Death,32,Yes,0,Pending,187389
+LIC99209,59,25,Life,7010183,2022424,Paid,Spouse,10,Natural Death,46,Yes,0,Approved,4691567
+LIC46250,30,15,Life,1975767,1386092,Paid,Child,9,Natural Death,50,Yes,0,Approved,1081452
+LIC81565,68,15,Life,8183823,900350,Paid,Spouse,4,Natural Death,39,Yes,0,Approved,5582689
+LIC14039,49,30,Life,8573296,3529027,Paid,Spouse,8,Natural Death,22,Yes,0,Approved,4623549
+LIC64624,56,20,Life,7667866,3255228,Paid,Spouse,6,Natural Death,27,No,0,Rejected,5217641
+LIC56845,66,15,Life,5694339,217647,Paid,Spouse,3,Natural Death,14,No,0,Rejected,4101545
+LIC27237,69,10,Life,6077809,2383679,Paid,Child,4,Accident,23,Yes,0,Approved,5087835
+LIC47739,49,30,Life,6596567,485477,Paid,Parent,2,Natural Death,27,No,0,Rejected,4442479
+LIC45228,21,25,Life,8202619,1733523,Paid,Sibling,1,Natural Death,13,Yes,0,Approved,5489605
+LIC70024,47,30,Life,4221080,4246656,Unpaid,Parent,8,Natural Death,11,Yes,0,Pending,3458580
+LIC23560,54,25,Life,7867857,4377308,Paid,Spouse,1,Critical Illness,52,Yes,0,Approved,5965173
+LIC92341,40,30,Life,4628690,3010033,Paid,Child,1,Natural Death,27,No,1,Rejected,3224199
+LIC44953,56,30,Life,5639433,1631420,Paid,Spouse,4,Natural Death,37,Yes,1,Rejected,3797894
+LIC17056,62,30,Life,9089782,836261,Paid,Spouse,10,Natural Death,54,Yes,1,Rejected,6481016
+LIC91876,32,25,Life,3081777,3544708,Paid,Child,10,Accident,34,Yes,0,Rejected,2379201
+LIC28578,60,25,Life,2948996,2878630,Paid,Spouse,6,Natural Death,51,Yes,0,Approved,1745897
+LIC11617,46,30,Life,395246,4294402,Paid,Spouse,9,Natural Death,16,Yes,0,Rejected,281810
+LIC10223,53,15,Life,3896176,3129042,Paid,Sibling,1,Natural Death,3,Yes,0,Approved,3233302
+LIC37632,30,20,Life,9099691,2812081,Paid,Child,7,Natural Death,19,Yes,0,Approved,4922204
+LIC68117,49,20,Life,1212384,176060,Unpaid,Child,10,Accident,27,Yes,0,Rejected,1006032
+LIC90476,24,20,Life,8343478,4374848,Unpaid,Spouse,5,Critical Illness,10,Yes,0,Rejected,5973220
+LIC74266,68,25,Life,1066964,2846461,Paid,Spouse,8,Accident,7,Yes,0,Rejected,854046
+LIC70083,39,25,Life,8637712,3127099,Paid,Parent,7,Accident,7,Yes,0,Approved,8195324
+LIC77663,45,15,Life,1063663,2894180,Paid,Spouse,4,Natural Death,43,Yes,0,Rejected,566647
+LIC87140,19,20,Life,5983182,2671578,Paid,Child,4,Natural Death,37,Yes,0,Approved,3968458
+LIC48136,59,20,Life,7180571,4637878,Paid,Spouse,6,Accident,21,Yes,0,Approved,5879911
+LIC77627,62,30,Life,5534538,1722795,Paid,Child,6,Natural Death,25,Yes,0,Approved,3991813
+LIC49968,23,25,Life,6549449,4143886,Paid,Spouse,9,Critical Illness,11,Yes,0,Approved,4443306
+LIC83396,45,20,Life,1406861,2304103,Unpaid,Parent,5,Natural Death,56,Yes,0,Rejected,978021
+LIC36226,45,15,Life,3319612,2989362,Paid,Parent,8,Natural Death,32,Yes,1,Rejected,2510729
+LIC46523,61,15,Life,3091005,612060,Paid,Parent,5,Accident,52,Yes,0,Approved,2784199
+LIC27693,61,20,Life,5136600,1556145,Paid,Spouse,2,Accident,18,Yes,0,Approved,4676970
+LIC16592,37,25,Life,4936319,2698202,Paid,Parent,6,Accident,35,Yes,0,Approved,4271648
+LIC62463,47,15,Life,457681,1242931,Paid,Child,9,Natural Death,4,Yes,0,Rejected,290487
+LIC38857,28,30,Life,8682626,4939084,Paid,Spouse,3,Accident,16,Yes,0,Approved,7413405
+LIC74686,45,15,Life,5829481,921522,Paid,Child,1,Natural Death,48,Yes,0,Approved,5123605
+LIC16248,42,10,Life,2254780,1592247,Paid,Spouse,1,Natural Death,3,Yes,0,Approved,1567477
+LIC35791,56,10,Life,8191208,4422216,Paid,Spouse,3,Critical Illness,28,Yes,1,Rejected,7185968
+LIC37578,50,25,Life,4623408,2231906,Paid,Parent,10,Accident,27,Yes,0,Approved,3956212
+LIC35152,18,20,Life,1042186,652276,Paid,Spouse,5,Natural Death,18,Yes,0,Approved,751682
+LIC27828,44,25,Life,5552727,1550134,Paid,Child,3,Accident,17,Yes,0,Approved,4366857
+LIC14649,69,25,Life,7316355,2654884,Paid,Spouse,9,Natural Death,28,Yes,0,Approved,5160153
+LIC53947,30,25,Life,7426585,1755243,Paid,Parent,8,Natural Death,49,Yes,0,Approved,5109975
+LIC27754,58,25,Life,5738917,4324692,Paid,Sibling,3,Natural Death,46,Yes,0,Approved,4062469
+LIC82836,20,30,Life,1324905,4072928,Paid,Parent,9,Critical Illness,18,Yes,0,Pending,873631
+LIC61495,56,30,Life,3305958,289779,Unpaid,Spouse,6,Natural Death,16,Yes,0,Rejected,2274715
+LIC83966,23,15,Life,5759277,3025605,Paid,Spouse,7,Accident,31,Yes,0,Approved,5173335
+LIC22984,25,10,Life,3458084,4938639,Paid,Child,4,Natural Death,26,Yes,0,Rejected,2314568
+LIC19454,44,25,Life,8793059,838140,Paid,Spouse,4,Accident,49,Yes,0,Approved,6621510
+LIC58536,26,15,Life,2180290,3608539,Paid,Spouse,2,Natural Death,57,Yes,0,Rejected,1387233
+LIC51230,54,10,Life,603322,3796037,Paid,Child,5,Accident,17,Yes,1,Rejected,550893
+LIC69041,50,20,Life,4510796,2173238,Paid,Child,8,Natural Death,21,Yes,0,Approved,2551962
+LIC27775,68,30,Life,5381057,4776276,Paid,Sibling,7,Accident,10,Yes,0,Approved,4733098
+LIC57075,59,10,Life,7217403,4638727,Paid,Spouse,7,Critical Illness,36,Yes,0,Approved,4715966
+LIC83343,61,20,Life,4277716,1668963,Unpaid,Spouse,6,Accident,4,Yes,0,Pending,3726445
+LIC56314,41,10,Life,7141447,640381,Paid,Spouse,3,Natural Death,29,Yes,1,Rejected,5612568
+LIC41443,32,30,Life,5237285,2982235,Paid,Sibling,5,Critical Illness,12,No,0,Rejected,3920537
+LIC62867,49,30,Life,2108802,3733909,Unpaid,Parent,1,Natural Death,37,Yes,0,Rejected,1697064
+LIC85662,49,15,Life,7534901,1589600,Paid,Parent,7,Accident,25,Yes,0,Approved,6854480
+LIC56257,41,25,Life,1748075,2277503,Paid,Sibling,9,Critical Illness,51,Yes,0,Pending,1577241
+LIC76120,58,10,Life,693948,4282939,Paid,Child,1,Natural Death,10,Yes,0,Rejected,441532
+LIC52097,69,10,Life,4368962,3120771,Paid,Child,2,Natural Death,30,Yes,0,Approved,3704011
+LIC62087,66,20,Life,6720645,1193647,Paid,Spouse,3,Natural Death,25,Yes,0,Approved,5259966
+LIC82362,66,30,Life,6889921,3661646,Paid,Child,3,Natural Death,6,No,0,Rejected,5841283
+LIC77661,69,10,Life,8583190,1466953,Paid,Child,8,Accident,16,Yes,0,Approved,6448014
+LIC74595,29,30,Life,7428161,2744245,Paid,Child,7,Natural Death,55,Yes,1,Rejected,5529412
+LIC27892,56,10,Life,980641,4172186,Paid,Sibling,6,Natural Death,44,Yes,0,Rejected,608126
+LIC29112,19,15,Life,4666134,471280,Paid,Sibling,10,Natural Death,31,Yes,0,Approved,2492536
+LIC35359,20,25,Life,1754205,959245,Paid,Parent,10,Natural Death,3,Yes,0,Approved,1503762
+LIC62043,66,10,Life,6806963,391207,Unpaid,Parent,4,Natural Death,6,Yes,0,Rejected,5770951
+LIC88090,54,30,Life,6851143,1280746,Paid,Child,9,Critical Illness,34,Yes,0,Approved,5571490
+LIC39673,66,15,Life,2751331,3339791,Unpaid,Spouse,1,Natural Death,35,Yes,0,Pending,2172472
+LIC48043,34,10,Life,3327748,642632,Unpaid,Spouse,2,Critical Illness,51,Yes,0,Pending,2187145
+LIC24974,66,20,Life,9423644,4087106,Paid,Child,4,Natural Death,28,Yes,0,Approved,7440982
+LIC10892,19,25,Life,4201070,4805185,Paid,Parent,3,Natural Death,19,Yes,0,Rejected,2605214
+LIC28213,19,10,Life,7565624,4804896,Paid,Spouse,1,Accident,41,No,0,Rejected,5683580
+LIC11635,45,15,Life,3083791,1522178,Paid,Sibling,5,Natural Death,25,Yes,0,Approved,1775397
+LIC44676,40,20,Life,3696605,1212189,Paid,Spouse,7,Natural Death,34,Yes,0,Approved,2610332
+LIC86106,54,15,Life,5148600,3920426,Paid,Spouse,2,Natural Death,54,Yes,0,Approved,4065374
+LIC26450,49,15,Life,6616438,464299,Paid,Child,5,Natural Death,17,Yes,0,Approved,4558737
+LIC30906,50,20,Life,9894095,2431486,Unpaid,Spouse,6,Natural Death,15,No,1,Rejected,5198894
+LIC35125,18,15,Life,5511499,3726158,Unpaid,Spouse,7,Natural Death,4,Yes,0,Pending,3287018
+LIC90430,36,20,Life,508623,4211900,Paid,Spouse,1,Natural Death,21,Yes,0,Rejected,267258
+LIC20582,19,10,Life,3847371,175438,Paid,Parent,7,Natural Death,26,Yes,0,Approved,3182447
+LIC76557,61,20,Life,3496903,3820183,Paid,Child,4,Natural Death,47,Yes,0,Rejected,2935219
+LIC20596,43,20,Life,9779010,1967043,Paid,Child,8,Natural Death,26,Yes,0,Approved,7379795
+LIC70008,49,25,Life,6198223,2249391,Paid,Child,4,Natural Death,13,Yes,0,Approved,4466739
+LIC90657,23,20,Life,1347116,685719,Paid,Spouse,6,Natural Death,24,Yes,0,Approved,1130738
+LIC21208,49,20,Life,3972763,2851445,Paid,Sibling,9,Critical Illness,17,No,0,Pending,3149529
+LIC29170,21,10,Life,6678450,858258,Unpaid,Spouse,5,Natural Death,12,Yes,0,Rejected,3807933
+LIC32268,28,25,Life,510375,4574474,Paid,Sibling,4,Accident,43,Yes,0,Rejected,377182
+LIC24320,34,30,Life,2326453,2914140,Paid,Child,8,Natural Death,29,Yes,0,Rejected,1769805
+LIC17404,55,10,Life,1471300,3614462,Paid,Sibling,9,Critical Illness,11,Yes,0,Rejected,975784
+LIC43379,41,10,Life,5438631,231948,Paid,Spouse,4,Natural Death,54,Yes,0,Approved,2894542
+LIC89503,22,30,Life,4042411,2632814,Paid,Child,3,Critical Illness,30,No,0,Rejected,2548828
+LIC39918,69,20,Life,6510208,3819457,Unpaid,Spouse,8,Accident,3,Yes,0,Rejected,5834590
+LIC25684,51,15,Life,9604024,1256751,Paid,Spouse,5,Natural Death,19,No,0,Rejected,6440340
+LIC77334,23,25,Life,6327764,1003692,Paid,Child,2,Critical Illness,33,Yes,0,Approved,4743752
+LIC53520,39,15,Life,6059046,267770,Paid,Spouse,10,Natural Death,46,Yes,0,Approved,3636893
+LIC32713,28,30,Life,6234207,4149906,Paid,Child,9,Natural Death,12,Yes,0,Approved,4353739
+LIC33864,65,10,Life,8140879,4886917,Paid,Spouse,3,Accident,39,Yes,0,Approved,7534597
+LIC76403,33,10,Life,3541861,2487245,Paid,Spouse,2,Critical Illness,31,Yes,1,Rejected,2655237
+LIC37320,50,25,Life,7559201,2752882,Paid,Parent,1,Natural Death,20,Yes,0,Approved,4031072
+LIC71116,26,10,Life,2815804,1840008,Paid,Child,8,Natural Death,49,Yes,0,Approved,1498624
+LIC57805,23,10,Life,4512717,1876525,Paid,Child,3,Accident,40,Yes,0,Approved,4287066
+LIC95945,33,25,Life,2182243,4563070,Paid,Child,7,Accident,41,No,0,Rejected,1813302
+LIC43169,46,25,Life,3613654,1388530,Unpaid,Parent,1,Critical Illness,51,Yes,0,Rejected,3231426
+LIC89642,20,30,Life,6186417,4516951,Paid,Spouse,1,Accident,8,Yes,0,Approved,5798697
+LIC92321,37,10,Life,8063020,2231913,Paid,Child,9,Natural Death,42,Yes,0,Approved,6160141
+LIC58463,53,10,Life,3470209,1528768,Paid,Sibling,8,Critical Illness,14,Yes,0,Approved,3178907
+LIC34896,36,30,Life,8804008,1615213,Paid,Parent,3,Natural Death,55,Yes,0,Approved,7615735
+LIC78715,43,20,Life,7523988,2813398,Paid,Child,6,Natural Death,16,No,0,Pending,6000150
+LIC71956,20,20,Life,3524664,738152,Paid,Child,3,Natural Death,46,Yes,0,Approved,3048942
+LIC55557,36,20,Life,8410880,452980,Paid,Parent,4,Natural Death,57,Yes,0,Approved,7275667
+LIC71656,37,30,Life,3794058,1088336,Unpaid,Child,1,Natural Death,12,Yes,0,Rejected,3025645
+LIC38385,49,10,Life,4784258,2928350,Paid,Spouse,5,Accident,56,Yes,0,Approved,3468483
+LIC92930,24,30,Life,8317654,1218932,Unpaid,Spouse,1,Natural Death,22,Yes,0,Rejected,6633075
+LIC79226,69,30,Life,4412377,1499087,Paid,Parent,1,Natural Death,17,Yes,0,Approved,2758332
+LIC86583,58,20,Life,9833233,2581528,Unpaid,Spouse,10,Accident,33,Yes,0,Rejected,7866115
+LIC50085,50,15,Life,433782,2158542,Paid,Parent,7,Natural Death,9,Yes,0,Pending,292196
+LIC62025,57,10,Life,7106117,987635,Paid,Spouse,6,Natural Death,43,Yes,0,Approved,6138315
+LIC56992,56,20,Life,6312674,3552626,Unpaid,Child,2,Natural Death,12,Yes,0,Rejected,4828073
+LIC45946,35,15,Life,5009109,1436689,Paid,Spouse,2,Critical Illness,12,Yes,1,Rejected,3299118
+LIC94810,57,15,Life,3935466,3866126,Unpaid,Spouse,7,Natural Death,50,No,0,Pending,3294557
+LIC16933,18,25,Life,1783246,3116983,Paid,Sibling,1,Natural Death,41,Yes,0,Rejected,1565080
+LIC41550,28,10,Life,926331,2896230,Paid,Parent,2,Natural Death,30,No,0,Pending,801305
+LIC64141,45,15,Life,1994291,2168433,Paid,Child,8,Natural Death,32,Yes,0,Pending,1050778
+LIC44122,42,20,Life,6553385,4506397,Unpaid,Child,6,Natural Death,39,Yes,0,Pending,5668877
+LIC48660,67,25,Life,5152075,3728621,Paid,Child,2,Natural Death,57,Yes,0,Approved,3940421
+LIC14481,40,10,Life,4098606,4606766,Paid,Child,7,Natural Death,5,Yes,0,Rejected,3528825
+LIC31355,48,30,Life,3078117,1347991,Paid,Child,4,Critical Illness,52,Yes,0,Approved,2812239
+LIC88344,47,20,Life,4681617,3781404,Paid,Spouse,2,Natural Death,45,Yes,0,Approved,3467940
+LIC24274,59,15,Life,7574626,1864188,Paid,Child,6,Natural Death,17,Yes,0,Approved,4657739
+LIC39589,52,15,Life,5487913,2157359,Paid,Parent,9,Natural Death,23,Yes,0,Approved,3155325
+LIC29020,24,20,Life,3933149,268401,Paid,Sibling,9,Natural Death,54,Yes,0,Approved,3386369
+LIC23746,33,15,Life,5516741,1035132,Paid,Spouse,8,Accident,39,Yes,0,Approved,3989951
+LIC41730,43,25,Life,3004802,209292,Paid,Parent,3,Natural Death,58,Yes,0,Approved,1847693
+LIC83107,65,10,Life,4357263,4741066,Unpaid,Child,3,Natural Death,14,No,0,Rejected,3189822
+LIC91305,69,25,Life,4688198,3217759,Paid,Child,2,Accident,6,Yes,0,Approved,4093555
+LIC51683,66,15,Life,9715406,513937,Paid,Spouse,5,Natural Death,49,Yes,0,Approved,5984973
+LIC89389,19,30,Life,2933460,3014391,Paid,Child,4,Natural Death,11,Yes,0,Rejected,2164934
+LIC90959,18,10,Life,7284609,2731206,Paid,Spouse,7,Natural Death,41,Yes,0,Approved,4884227
+LIC69525,65,10,Life,6416538,1242097,Paid,Spouse,4,Natural Death,44,Yes,0,Approved,3708184
+LIC76496,29,20,Life,4315362,237771,Paid,Parent,9,Natural Death,30,Yes,0,Approved,2336774
+LIC64087,22,20,Life,1452557,287199,Paid,Parent,2,Natural Death,25,Yes,0,Approved,839448
+LIC33181,54,30,Life,1690687,2907281,Unpaid,Child,6,Natural Death,47,Yes,0,Rejected,1110719
+LIC55574,49,10,Life,9511768,2782481,Paid,Sibling,7,Critical Illness,42,Yes,0,Approved,8744024
+LIC53317,26,30,Life,4257025,4884777,Unpaid,Spouse,4,Natural Death,46,Yes,0,Rejected,3370927
+LIC18376,58,20,Life,5472864,2324316,Unpaid,Spouse,6,Natural Death,24,Yes,0,Rejected,3669477
+LIC13593,52,20,Life,3988963,3652615,Paid,Child,7,Natural Death,26,Yes,0,Approved,3126096
+LIC72407,36,10,Life,4074910,1633214,Paid,Spouse,4,Natural Death,53,Yes,0,Approved,3193451
+LIC60614,65,25,Life,3568045,801518,Paid,Spouse,8,Natural Death,28,Yes,0,Approved,3033572
+LIC76268,33,15,Life,5385773,563313,Paid,Spouse,9,Critical Illness,32,No,0,Rejected,4521937
+LIC40548,20,20,Life,5032691,3981586,Paid,Spouse,1,Accident,35,Yes,0,Approved,4195493
+LIC20505,37,20,Life,1168616,3264215,Paid,Parent,7,Critical Illness,18,Yes,1,Rejected,998107
+LIC23738,41,25,Life,4417733,3510989,Paid,Spouse,9,Critical Illness,24,Yes,0,Approved,2979110
+LIC13642,50,25,Life,8114520,2382214,Paid,Child,10,Natural Death,51,Yes,0,Approved,7039805
+LIC21627,41,30,Life,9839564,2380229,Paid,Spouse,5,Natural Death,59,No,0,Rejected,5328135
+LIC29583,69,30,Life,1690036,1913462,Paid,Child,2,Natural Death,52,Yes,0,Rejected,1398306
+LIC72629,28,15,Life,3069729,704224,Unpaid,Spouse,10,Natural Death,45,Yes,0,Rejected,2539840
+LIC89118,66,15,Life,7785159,2300397,Paid,Parent,6,Critical Illness,20,Yes,0,Approved,5466153
+LIC91846,25,10,Life,7379156,2049284,Paid,Child,7,Natural Death,9,Yes,0,Approved,6484652
+LIC68709,53,30,Life,9654531,2051676,Paid,Spouse,2,Critical Illness,52,Yes,0,Approved,7395742
+LIC48144,55,20,Life,9144718,1734532,Paid,Child,2,Natural Death,28,Yes,0,Approved,7514076
+LIC34639,57,30,Life,9552771,504418,Paid,Spouse,10,Critical Illness,10,Yes,0,Approved,8874038
+LIC44581,37,20,Life,8104428,1522542,Unpaid,Child,10,Critical Illness,8,Yes,0,Rejected,5690320
+LIC46583,52,25,Life,4402271,4523014,Paid,Spouse,1,Accident,32,Yes,0,Rejected,3708842
+LIC37897,65,30,Life,4242879,4906854,Paid,Sibling,4,Accident,41,Yes,0,Rejected,3709591
+LIC34675,42,25,Life,2522523,612621,Paid,Spouse,7,Natural Death,25,No,0,Rejected,1479422
+LIC17204,52,15,Life,9801869,3579801,Unpaid,Child,9,Accident,34,Yes,0,Rejected,9059582
+LIC78104,42,15,Life,4946771,4858163,Paid,Spouse,3,Critical Illness,24,Yes,0,Approved,3191792
+LIC94095,46,10,Life,8840145,1648099,Paid,Spouse,7,Accident,44,Yes,0,Approved,8568760
+LIC43507,35,30,Life,1956124,4244463,Paid,Child,7,Accident,45,Yes,0,Rejected,1666924
+LIC58507,63,25,Life,1041531,3863233,Paid,Sibling,7,Accident,59,Yes,0,Rejected,1009557
+LIC25803,35,20,Life,1064645,1261569,Paid,Spouse,2,Accident,47,Yes,0,Rejected,896946
+LIC28833,19,15,Life,1628127,4611307,Paid,Spouse,6,Natural Death,11,Yes,0,Rejected,873686
+LIC22797,52,15,Life,5330076,1245885,Unpaid,Spouse,2,Accident,33,Yes,0,Rejected,5196231
+LIC53782,33,20,Life,9059690,1206083,Paid,Spouse,6,Natural Death,9,Yes,0,Approved,6358028
+LIC27868,58,25,Life,4454849,2024324,Paid,Spouse,10,Natural Death,11,Yes,0,Approved,2657185
+LIC48326,53,25,Life,7774587,3948190,Paid,Child,3,Natural Death,15,Yes,1,Rejected,5456151
+LIC70104,50,30,Life,6715350,3438445,Paid,Spouse,2,Natural Death,5,No,0,Rejected,4630859
+LIC66323,21,30,Life,8536900,2792974,Paid,Spouse,6,Natural Death,37,Yes,0,Approved,6263180
+LIC29346,50,10,Life,1815777,3542099,Paid,Parent,2,Natural Death,35,Yes,0,Pending,1115184
+LIC59557,31,15,Life,3712664,1329180,Unpaid,Spouse,5,Natural Death,23,Yes,0,Rejected,2508487
+LIC13024,38,30,Life,1173181,3383178,Paid,Spouse,2,Natural Death,33,Yes,0,Pending,702380
+LIC71853,65,25,Life,1691633,4581211,Paid,Spouse,3,Natural Death,54,Yes,1,Rejected,1009009
+LIC58550,37,20,Life,2261774,2634182,Paid,Child,3,Accident,36,Yes,0,Rejected,1753392
+LIC34566,25,25,Life,2990358,1858286,Paid,Spouse,6,Critical Illness,34,Yes,1,Rejected,2328817
+LIC11461,24,15,Life,4060562,4649757,Paid,Child,6,Accident,59,Yes,0,Rejected,3550189
+LIC55967,20,25,Life,7176610,4915313,Paid,Spouse,10,Critical Illness,37,Yes,0,Approved,6662081
+LIC79883,34,10,Life,1965524,4413089,Paid,Child,3,Accident,17,Yes,0,Rejected,1428916
+LIC39533,50,15,Life,1450632,2847921,Unpaid,Spouse,3,Natural Death,58,Yes,0,Rejected,980129
+LIC28214,65,20,Life,6410715,4424142,Paid,Child,1,Accident,34,Yes,0,Approved,4969769
+LIC15703,29,10,Life,8726086,319160,Paid,Parent,7,Accident,8,Yes,0,Approved,6764710
+LIC19797,68,15,Life,3443087,2619931,Paid,Child,8,Natural Death,47,Yes,0,Approved,2895688
+LIC53828,39,20,Life,1109711,491904,Unpaid,Spouse,2,Natural Death,23,Yes,0,Rejected,974361
+LIC15824,39,10,Life,3911584,628526,Paid,Spouse,4,Accident,35,Yes,0,Approved,3830232
+LIC30510,63,10,Life,7113283,887393,Paid,Spouse,10,Natural Death,34,Yes,0,Approved,4368719
+LIC17523,47,15,Life,1819715,3395503,Paid,Spouse,7,Accident,54,Yes,0,Rejected,1781869
+LIC25185,55,30,Life,2790310,864422,Paid,Spouse,8,Natural Death,21,No,0,Rejected,1911260
+LIC56973,55,10,Life,6514768,784983,Paid,Parent,1,Natural Death,35,Yes,0,Approved,4193681
+LIC51285,62,10,Life,9549220,2313429,Paid,Spouse,4,Natural Death,30,Yes,0,Approved,8209895
+LIC10182,68,20,Life,8524454,3185812,Paid,Child,6,Natural Death,33,Yes,0,Approved,5759605
+LIC46513,25,25,Life,9015995,4325115,Paid,Child,3,Natural Death,23,Yes,0,Approved,7751457
+LIC22069,44,15,Life,6926451,2926280,Paid,Child,5,Accident,56,Yes,0,Approved,6442346
+LIC71640,44,15,Life,8264220,2988687,Paid,Spouse,10,Accident,36,Yes,1,Rejected,7686615
+LIC19067,51,30,Life,1744613,1466842,Paid,Parent,9,Critical Illness,17,Yes,0,Approved,1455663
+LIC42364,38,30,Life,1497638,2381256,Paid,Spouse,3,Natural Death,16,Yes,0,Pending,1246999
+LIC70189,47,15,Life,7334897,3739024,Unpaid,Parent,5,Accident,21,Yes,0,Rejected,5926494
+LIC82816,50,30,Life,7948670,4446650,Paid,Parent,8,Natural Death,45,Yes,1,Rejected,6050941
+LIC34380,45,20,Life,2630525,3752418,Unpaid,Parent,6,Natural Death,17,Yes,0,Rejected,1988987
+LIC88867,64,15,Life,7639103,2331608,Paid,Child,4,Natural Death,8,Yes,0,Approved,5379346
+LIC42927,50,30,Life,2656070,3980010,Paid,Spouse,8,Natural Death,54,Yes,1,Rejected,1427147
+LIC32031,22,15,Life,9078234,3691771,Unpaid,Spouse,3,Natural Death,11,Yes,1,Rejected,7804967
+LIC67095,65,25,Life,488859,4129441,Paid,Child,3,Natural Death,39,Yes,1,Rejected,311447
+LIC63903,36,10,Life,5208341,1010652,Paid,Spouse,4,Accident,22,Yes,0,Approved,3815138
+LIC82821,21,15,Life,4949766,2238370,Paid,Parent,9,Accident,36,Yes,0,Approved,4771373
+LIC32933,52,10,Life,1746236,1598485,Paid,Spouse,5,Natural Death,40,Yes,0,Approved,1497903
+LIC66330,66,30,Life,9182913,1617343,Paid,Spouse,8,Natural Death,28,Yes,0,Approved,4934120
+LIC63651,34,10,Life,4457341,3375495,Paid,Spouse,6,Natural Death,20,No,0,Rejected,3912425
+LIC80481,61,15,Life,3959834,3435744,Paid,Spouse,3,Natural Death,30,Yes,0,Approved,2522772
+LIC18856,45,25,Life,2827988,805612,Paid,Child,8,Accident,57,Yes,0,Approved,2151596
+LIC88494,47,30,Life,5677093,4044528,Paid,Parent,9,Natural Death,53,Yes,0,Approved,3222836
+LIC16111,46,15,Life,8792974,2126475,Paid,Child,8,Accident,11,Yes,0,Approved,7104600
+LIC37200,63,30,Life,702420,2191912,Paid,Parent,4,Critical Illness,34,Yes,0,Pending,445974
+LIC80257,23,20,Life,5729046,3194311,Paid,Parent,6,Natural Death,55,Yes,0,Approved,3341774
+LIC79779,52,10,Life,1879161,335622,Unpaid,Parent,1,Critical Illness,58,Yes,0,Rejected,1476771
+LIC28763,58,20,Life,9626807,2012889,Paid,Spouse,4,Natural Death,8,Yes,0,Approved,7687351
+LIC67853,54,15,Life,860902,1956862,Unpaid,Parent,8,Natural Death,16,No,0,Pending,488072
+LIC50323,41,25,Life,7762116,4076390,Paid,Spouse,1,Natural Death,30,Yes,1,Pending,4667611
+LIC30517,46,30,Life,1738112,1446436,Paid,Spouse,3,Natural Death,26,Yes,0,Approved,1137145
+LIC78828,66,10,Life,1926676,717540,Paid,Child,1,Natural Death,15,Yes,0,Approved,1647448
+LIC91517,63,30,Life,9958681,2245690,Paid,Spouse,9,Natural Death,45,Yes,0,Approved,5653456
+LIC57054,48,15,Life,1885996,1638236,Paid,Spouse,2,Accident,14,Yes,0,Approved,1672158
+LIC40748,52,30,Life,3446417,4755815,Paid,Spouse,9,Critical Illness,53,Yes,0,Rejected,2276057
+LIC28701,50,10,Life,9291044,3032410,Paid,Spouse,4,Accident,21,Yes,0,Approved,8558583
+LIC20584,69,15,Life,1552144,1454355,Unpaid,Sibling,2,Natural Death,23,Yes,0,Rejected,881138
+LIC92528,38,30,Life,1751330,2725480,Paid,Spouse,4,Accident,29,Yes,0,Rejected,1394751
+LIC32886,49,25,Life,1171248,3474083,Paid,Spouse,10,Accident,21,Yes,0,Rejected,1006236
+LIC26958,40,15,Life,4857851,2514722,Paid,Child,6,Accident,26,Yes,0,Approved,4034710
+LIC54592,50,15,Life,6895306,2951092,Paid,Spouse,7,Accident,28,Yes,0,Approved,5923856
+LIC62015,20,25,Life,5578750,2300229,Paid,Sibling,3,Critical Illness,47,Yes,0,Approved,3687930
+LIC16181,35,20,Life,2807411,1572534,Paid,Spouse,3,Natural Death,30,Yes,0,Approved,1596112
+LIC68312,42,10,Life,1893439,1772907,Unpaid,Child,10,Accident,48,Yes,0,Rejected,1507926
+LIC72892,59,20,Life,2031094,2565967,Paid,Child,8,Natural Death,58,Yes,0,Rejected,1522916
+LIC95392,48,30,Life,3637172,4725112,Paid,Sibling,5,Critical Illness,20,Yes,0,Rejected,2377937
+LIC13807,20,25,Life,9647933,2920574,Paid,Child,4,Natural Death,46,Yes,0,Approved,6875307
+LIC89543,57,20,Life,7119875,2938939,Paid,Parent,7,Natural Death,38,Yes,0,Approved,3705946
+LIC41166,63,15,Life,6123361,4036280,Paid,Spouse,7,Natural Death,44,Yes,1,Rejected,4767555
+LIC81851,41,30,Life,2163571,2094940,Paid,Spouse,9,Accident,31,Yes,0,Approved,1916853
+LIC71348,67,30,Life,5742511,2149409,Paid,Spouse,9,Natural Death,19,Yes,0,Approved,3211424
+LIC51378,49,20,Life,9185826,3222382,Paid,Parent,5,Natural Death,6,Yes,0,Approved,4950377
+LIC55677,64,20,Life,4015144,3931857,Paid,Spouse,8,Critical Illness,46,Yes,0,Approved,3485413
+LIC74513,39,25,Life,3636252,4587871,Paid,Spouse,10,Critical Illness,47,No,0,Rejected,2377335
+LIC28394,40,10,Life,1017052,341464,Paid,Spouse,1,Natural Death,31,Yes,0,Approved,771836
+LIC23741,19,20,Life,7796585,4789400,Paid,Spouse,9,Natural Death,6,Yes,0,Approved,5845887
+LIC73189,44,20,Life,6469324,2723829,Paid,Spouse,8,Accident,12,Yes,0,Approved,6246668
+LIC88450,59,15,Life,1628080,168581,Unpaid,Sibling,6,Critical Illness,27,Yes,0,Rejected,1413282
+LIC70062,19,30,Life,9690536,3902256,Unpaid,Child,3,Natural Death,33,Yes,0,Rejected,5419305
+LIC40574,43,10,Life,2721279,388540,Paid,Child,3,Accident,5,Yes,0,Approved,2262541
+LIC57710,34,15,Life,7703888,551590,Paid,Parent,8,Natural Death,49,Yes,0,Approved,5846444
+LIC10891,57,25,Life,6319848,1468412,Paid,Spouse,5,Accident,4,Yes,0,Approved,5640689
+LIC11412,50,25,Life,2926016,3410492,Paid,Spouse,10,Accident,59,Yes,0,Rejected,2429515
+LIC50119,26,20,Life,1444289,1680369,Unpaid,Spouse,7,Natural Death,27,Yes,0,Rejected,973857
+LIC10369,60,20,Life,642939,922328,Paid,Spouse,5,Natural Death,51,No,0,Rejected,530642
+LIC19728,65,25,Life,9640815,4859479,Unpaid,Child,8,Critical Illness,8,Yes,0,Rejected,6029024
+LIC10956,56,20,Life,3482972,3160691,Unpaid,Spouse,10,Accident,28,Yes,0,Rejected,2698704
+LIC95842,46,10,Life,8892832,1408097,Paid,Spouse,10,Natural Death,10,Yes,0,Approved,4923595
+LIC27270,59,20,Life,4614473,3350354,Paid,Child,4,Accident,37,Yes,0,Approved,3866441
+LIC81166,43,30,Life,2911793,1344315,Paid,Sibling,2,Accident,29,No,0,Rejected,2675281
+LIC65951,52,20,Life,2519124,2625508,Unpaid,Parent,3,Natural Death,27,Yes,0,Rejected,1860777
+LIC86568,67,15,Life,4123227,2426219,Paid,Parent,8,Accident,20,Yes,0,Approved,3303048
+LIC80222,42,10,Life,2273290,1408311,Unpaid,Parent,7,Natural Death,56,Yes,1,Rejected,1553199
+LIC54312,41,15,Life,2718970,4560784,Paid,Spouse,2,Critical Illness,3,Yes,0,Rejected,2310490
+LIC26571,30,15,Life,4089877,1339467,Paid,Parent,6,Natural Death,50,Yes,0,Approved,2264396
+LIC29741,24,30,Life,1927408,214074,Unpaid,Spouse,9,Natural Death,41,Yes,0,Rejected,1197993
+LIC74117,53,10,Life,3001742,2620466,Paid,Child,4,Natural Death,5,No,0,Rejected,2217268
+LIC83400,62,10,Life,1255675,3705180,Paid,Child,9,Accident,57,No,0,Rejected,909736
+LIC23043,37,10,Life,6216854,4533120,Paid,Spouse,2,Accident,6,No,0,Rejected,5176354
+LIC98116,18,10,Life,7636754,840645,Paid,Parent,2,Critical Illness,43,Yes,1,Rejected,5473079
+LIC71265,25,10,Life,1165188,3337093,Paid,Sibling,9,Accident,39,Yes,0,Rejected,866060
+LIC71334,63,30,Life,2361088,1067481,Paid,Spouse,7,Natural Death,53,Yes,0,Approved,1618130
+LIC13951,33,20,Life,8218006,3644804,Unpaid,Parent,7,Critical Illness,17,Yes,0,Rejected,5323260
+LIC92740,31,15,Life,2520484,112507,Unpaid,Spouse,1,Natural Death,10,Yes,0,Rejected,2134730
+LIC53075,29,10,Life,4305223,1155710,Paid,Child,6,Accident,40,Yes,0,Approved,3448842
+LIC28596,68,20,Life,687510,2388377,Paid,Child,7,Natural Death,52,Yes,0,Rejected,541516
+LIC87588,40,20,Life,6554986,4437373,Paid,Child,6,Accident,21,Yes,0,Approved,5538085
+LIC19593,32,15,Life,7809964,856564,Paid,Sibling,6,Accident,58,No,0,Rejected,6494827
+LIC35346,45,30,Life,5995250,3968949,Unpaid,Parent,2,Accident,49,Yes,0,Rejected,4850404
+LIC18363,51,25,Life,4255447,1659473,Paid,Parent,6,Natural Death,28,No,0,Rejected,3257169
+LIC11549,19,25,Life,1873879,1761952,Paid,Spouse,4,Natural Death,41,Yes,0,Approved,1434289
+LIC54740,49,20,Life,1980752,787954,Paid,Sibling,9,Natural Death,12,Yes,0,Approved,1718545
+LIC76304,40,15,Life,3493331,2958056,Paid,Spouse,1,Accident,40,Yes,0,Approved,2841740
+LIC42450,39,25,Life,3964455,757173,Paid,Parent,8,Natural Death,16,Yes,0,Approved,3132782
+LIC49893,68,20,Life,7453817,4560579,Paid,Spouse,5,Critical Illness,51,No,0,Rejected,5242699
+LIC40917,42,30,Life,4535518,729447,Paid,Spouse,1,Natural Death,43,Yes,1,Rejected,3181085
+LIC14539,39,25,Life,8991690,1111404,Paid,Child,4,Natural Death,21,Yes,0,Approved,6574686
+LIC57043,39,20,Life,8789747,3030248,Paid,Spouse,1,Accident,32,Yes,0,Approved,7479994
+LIC74827,66,20,Life,5422798,2663987,Paid,Spouse,6,Natural Death,7,Yes,0,Approved,4238660
+LIC12087,69,10,Life,4104722,2803913,Paid,Spouse,2,Critical Illness,57,Yes,0,Approved,3354997
+LIC13299,59,30,Life,5415622,2585232,Paid,Spouse,5,Accident,33,No,0,Rejected,4221310
+LIC25103,23,10,Life,7079771,2428907,Paid,Spouse,7,Natural Death,9,Yes,0,Approved,4597801
+LIC58681,32,15,Life,9796394,4582688,Paid,Spouse,2,Natural Death,21,Yes,0,Approved,6626277
+LIC34805,60,10,Life,8681209,2879915,Paid,Child,6,Natural Death,33,Yes,0,Approved,7246814
+LIC18747,54,10,Life,3375684,2413162,Paid,Spouse,6,Natural Death,54,Yes,0,Approved,2760812
+LIC69441,50,25,Life,829085,4931909,Unpaid,Child,5,Accident,41,Yes,0,Rejected,796088
+LIC14095,25,20,Life,6271845,965113,Unpaid,Spouse,5,Natural Death,26,No,0,Rejected,4895236
+LIC45953,61,30,Life,2718638,2742794,Paid,Sibling,3,Natural Death,36,Yes,0,Rejected,2133396
+LIC29651,61,10,Life,803103,2261549,Unpaid,Parent,10,Natural Death,59,Yes,0,Rejected,656820
+LIC16349,22,30,Life,2189968,2395704,Paid,Spouse,10,Natural Death,25,Yes,0,Rejected,1770128
+LIC59449,56,10,Life,5503943,4631025,Paid,Parent,2,Natural Death,50,Yes,0,Approved,4010847
+LIC20685,21,15,Life,5697191,473332,Paid,Parent,7,Critical Illness,47,Yes,0,Approved,4946581
+LIC14354,23,10,Life,1457008,342575,Paid,Sibling,1,Accident,42,Yes,0,Approved,1399020
+LIC12469,62,25,Life,6673507,1509700,Paid,Child,6,Accident,8,Yes,0,Approved,5634234
+LIC38535,49,20,Life,7637693,79336,Paid,Spouse,6,Accident,40,Yes,0,Approved,6020203
+LIC51439,69,15,Life,5337997,3251078,Paid,Child,3,Natural Death,43,Yes,0,Approved,4497515
+LIC51611,47,10,Life,7470518,1692425,Paid,Child,2,Critical Illness,38,Yes,0,Approved,5637831
+LIC23702,64,30,Life,5711934,2657622,Paid,Child,2,Natural Death,29,Yes,0,Approved,4671521
+LIC91049,52,15,Life,8373321,1936963,Unpaid,Spouse,9,Natural Death,13,Yes,0,Rejected,6101827
+LIC80235,57,15,Life,8099284,2822605,Paid,Parent,5,Natural Death,7,Yes,0,Approved,6824030
+LIC30749,69,10,Life,1203171,1497947,Paid,Sibling,7,Natural Death,59,Yes,0,Pending,1027831
+LIC67535,33,15,Life,7414938,4226426,Paid,Spouse,5,Accident,19,Yes,0,Approved,7083111
+LIC26934,30,30,Life,3100737,3906756,Paid,Spouse,7,Natural Death,54,Yes,0,Rejected,1803081
+LIC45720,67,15,Life,1570485,1548339,Paid,Spouse,4,Accident,9,No,0,Rejected,1367490
+LIC58054,59,30,Life,7245900,726296,Paid,Parent,8,Natural Death,29,Yes,0,Approved,4213498
+LIC30131,47,10,Life,1881076,429039,Paid,Child,10,Natural Death,49,Yes,0,Approved,1476136
+LIC96204,36,20,Life,8701598,578714,Paid,Child,10,Accident,59,No,0,Rejected,8312191
+LIC34372,34,15,Life,5512399,2961190,Paid,Child,7,Natural Death,17,Yes,1,Rejected,3205465
+LIC69610,36,20,Life,1181883,4685352,Paid,Child,10,Natural Death,48,Yes,0,Rejected,967265
+LIC91222,45,30,Life,1868321,602439,Paid,Spouse,5,Natural Death,15,Yes,0,Approved,1198977
+LIC85365,43,15,Life,3493705,4192535,Paid,Child,6,Accident,13,Yes,0,Pending,2589062
+LIC67202,54,25,Life,6354512,323452,Paid,Parent,5,Accident,47,Yes,0,Approved,4607504
+LIC25946,43,20,Life,3959505,828883,Paid,Sibling,7,Natural Death,28,Yes,0,Approved,2203842
+LIC36053,40,15,Life,8615414,4421047,Unpaid,Sibling,2,Critical Illness,24,Yes,0,Rejected,7555408
+LIC86074,26,20,Life,5618952,4993772,Unpaid,Sibling,5,Critical Illness,30,No,0,Rejected,3969688
+LIC75039,29,15,Life,4809688,2239921,Unpaid,Child,10,Accident,26,Yes,0,Rejected,3811838
+LIC51899,18,10,Life,4464423,3248156,Paid,Child,3,Accident,31,Yes,0,Approved,4082251
+LIC87148,18,20,Life,8381883,4872139,Paid,Parent,9,Natural Death,11,Yes,0,Approved,6687025
+LIC70694,64,25,Life,8506681,812371,Paid,Sibling,6,Accident,44,Yes,0,Approved,6750589
+LIC46227,51,25,Life,7370837,3307945,Paid,Spouse,10,Natural Death,6,Yes,0,Approved,6010594
+LIC73141,49,30,Life,1719603,3818950,Paid,Spouse,3,Natural Death,51,Yes,0,Rejected,939582
+LIC99629,65,15,Life,1950740,192980,Paid,Spouse,7,Critical Illness,48,Yes,0,Approved,1604134
+LIC85179,42,20,Life,1063403,4746671,Unpaid,Child,4,Accident,58,Yes,1,Pending,805219
+LIC88424,57,30,Life,9468511,2484003,Paid,Spouse,3,Natural Death,20,Yes,0,Approved,5998875
+LIC78915,62,20,Life,1085421,307354,Unpaid,Spouse,8,Natural Death,45,Yes,0,Rejected,652497
+LIC22060,18,15,Life,4478384,3256943,Paid,Spouse,4,Accident,18,Yes,1,Rejected,4149843
+LIC26391,33,25,Life,5695671,1967160,Paid,Spouse,1,Natural Death,35,Yes,0,Approved,3081663
+LIC74463,56,10,Life,1178836,3365258,Paid,Parent,6,Natural Death,31,Yes,0,Rejected,839526
+LIC25106,22,25,Life,3423522,4421545,Paid,Spouse,10,Natural Death,41,Yes,0,Rejected,3004462
+LIC74711,39,30,Life,2417181,2285883,Paid,Child,1,Natural Death,12,Yes,0,Approved,1531431
+LIC80669,46,10,Life,8768438,2600982,Paid,Child,5,Accident,11,Yes,0,Approved,7916238
+LIC84927,20,30,Life,1756518,814265,Paid,Parent,7,Natural Death,33,Yes,0,Approved,973013
+LIC94360,29,15,Life,2859083,358617,Paid,Spouse,6,Accident,30,Yes,0,Approved,2226099
+LIC88528,43,10,Life,4313640,3030346,Unpaid,Sibling,2,Natural Death,59,Yes,0,Rejected,2847401
+LIC84341,33,30,Life,4700398,794748,Paid,Child,4,Accident,5,Yes,0,Approved,3659759
+LIC45842,68,15,Life,9825105,3686562,Unpaid,Sibling,2,Critical Illness,56,Yes,0,Rejected,7302642
+LIC26084,54,25,Life,5077708,2104410,Paid,Sibling,1,Accident,57,Yes,0,Approved,4517578
+LIC65789,39,15,Life,8080317,2527748,Paid,Spouse,3,Critical Illness,16,Yes,0,Approved,5332899
+LIC26648,46,20,Life,9454791,784275,Paid,Spouse,3,Critical Illness,27,Yes,0,Approved,7002551
+LIC61915,31,15,Life,9211501,1347819,Paid,Spouse,7,Natural Death,17,Yes,0,Approved,5102657
+LIC86762,45,15,Life,8481447,1084186,Paid,Child,1,Accident,4,Yes,0,Approved,7878342
+LIC78870,22,20,Life,4095958,648506,Paid,Spouse,9,Critical Illness,26,Yes,0,Approved,2928331
+LIC83650,64,30,Life,7276042,606718,Paid,Spouse,6,Natural Death,16,Yes,0,Approved,4802860
+LIC29970,66,30,Life,9039765,1646853,Paid,Child,4,Natural Death,50,Yes,0,Approved,6827664
+LIC87110,47,15,Life,1465898,402414,Paid,Spouse,3,Critical Illness,9,Yes,0,Approved,951704
+LIC59456,63,20,Life,2320539,3013944,Paid,Spouse,3,Accident,38,Yes,0,Rejected,1694289
+LIC78353,69,20,Life,1080412,2397693,Paid,Child,2,Natural Death,52,Yes,0,Rejected,611984
+LIC59540,22,25,Life,6147148,2813545,Paid,Spouse,2,Natural Death,26,Yes,0,Approved,4642893
+LIC79415,29,30,Life,3431185,3566144,Paid,Spouse,10,Accident,29,Yes,0,Rejected,2505202
+LIC27184,33,10,Life,7519764,3998401,Paid,Child,5,Natural Death,39,Yes,0,Approved,4739283
+LIC26342,43,30,Life,8906483,174932,Paid,Child,9,Accident,40,Yes,0,Approved,7444547
+LIC98853,43,30,Life,6123098,318083,Paid,Parent,2,Accident,32,Yes,1,Rejected,4777657
+LIC86710,65,25,Life,1428337,1801498,Paid,Child,2,Accident,29,Yes,0,Rejected,1042868
+LIC63628,38,10,Life,684814,3927809,Paid,Child,6,Natural Death,41,No,0,Rejected,507475
+LIC66313,56,25,Life,8559922,4926709,Paid,Child,10,Accident,17,Yes,0,Approved,7493608
+LIC72132,53,10,Life,9814742,1608426,Paid,Parent,2,Accident,28,Yes,0,Approved,8734466
+LIC27446,50,15,Life,3890583,3280431,Unpaid,Parent,4,Accident,3,Yes,0,Rejected,3423203
+LIC88690,47,10,Life,1799908,2642316,Paid,Parent,6,Natural Death,58,Yes,0,Rejected,988416
+LIC50283,54,25,Life,2364412,339220,Paid,Child,5,Natural Death,6,Yes,0,Approved,1862036
+LIC12953,40,30,Life,5509792,4026765,Paid,Spouse,1,Critical Illness,31,Yes,0,Approved,4466308
+LIC28635,27,10,Life,2553847,1445285,Paid,Spouse,6,Natural Death,59,Yes,1,Rejected,1541113
+LIC74128,22,10,Life,3092478,4726029,Paid,Spouse,1,Natural Death,3,Yes,1,Rejected,2228235
+LIC36105,53,20,Life,2184117,2972705,Paid,Sibling,3,Natural Death,45,Yes,0,Rejected,1566820
+LIC76436,51,30,Life,6149852,2714749,Paid,Child,10,Accident,52,Yes,0,Approved,4945828
+LIC23914,69,15,Life,229725,4049453,Paid,Parent,5,Natural Death,48,No,0,Rejected,165525
+LIC50981,48,25,Life,9774182,1456978,Paid,Spouse,10,Natural Death,24,Yes,1,Rejected,5367475
+LIC88281,27,15,Life,9384536,2971989,Paid,Parent,5,Natural Death,13,Yes,0,Approved,7968082
+LIC62766,36,30,Life,1088036,1034156,Paid,Spouse,10,Accident,12,Yes,0,Approved,966611
+LIC73787,49,10,Life,3171783,3763543,Paid,Spouse,6,Natural Death,19,Yes,1,Rejected,2168938
+LIC94281,18,10,Life,2862761,913659,Unpaid,Spouse,10,Natural Death,38,Yes,0,Pending,2430671
+LIC66844,22,30,Life,6724559,4993082,Paid,Child,8,Natural Death,58,Yes,0,Approved,5241524
+LIC37361,62,10,Life,2713024,2287035,Unpaid,Child,5,Critical Illness,49,Yes,0,Rejected,2271035
+LIC85887,21,10,Life,2598083,1253920,Unpaid,Parent,1,Natural Death,28,Yes,1,Rejected,2103398
+LIC61144,33,10,Life,6736295,3158591,Paid,Spouse,5,Natural Death,50,Yes,0,Approved,4288399
+LIC80463,41,25,Life,4109439,3660954,Paid,Child,3,Natural Death,23,Yes,0,Approved,3027874
+LIC87443,33,25,Life,5827745,797852,Paid,Child,4,Critical Illness,15,No,0,Rejected,3615041
+LIC66028,19,20,Life,4111146,1206618,Paid,Spouse,8,Accident,11,Yes,0,Approved,3730403
+LIC89623,66,15,Life,1907017,3961147,Paid,Parent,7,Critical Illness,13,Yes,0,Rejected,1189835
+LIC91545,45,30,Life,889556,1157810,Paid,Parent,5,Accident,13,Yes,0,Rejected,739304
+LIC28988,49,30,Life,7488538,862283,Paid,Parent,2,Natural Death,8,Yes,1,Rejected,4206095
+LIC50680,44,30,Life,2453722,2964863,Paid,Parent,6,Accident,3,Yes,0,Rejected,1792862
+LIC63599,37,20,Life,1849729,1871367,Unpaid,Parent,6,Natural Death,56,Yes,0,Rejected,1328961
+LIC17063,41,25,Life,1316271,3422863,Paid,Spouse,10,Natural Death,8,Yes,0,Rejected,703908
+LIC98234,29,20,Life,3299555,2949033,Paid,Parent,10,Natural Death,15,Yes,0,Approved,2255714
+LIC57196,67,30,Life,5883797,4582669,Paid,Spouse,6,Natural Death,24,Yes,0,Approved,3738052
+LIC18816,52,15,Life,1881641,1628315,Unpaid,Spouse,9,Critical Illness,58,Yes,0,Rejected,1431767
+LIC41836,50,10,Life,716409,1399590,Paid,Spouse,8,Natural Death,33,Yes,0,Rejected,580002
+LIC85129,50,25,Life,866165,3554438,Paid,Parent,8,Critical Illness,24,Yes,0,Rejected,623030
+LIC15428,68,25,Life,2988363,4630197,Paid,Parent,1,Natural Death,39,Yes,0,Rejected,2419367
+LIC48769,60,20,Life,4676321,3095529,Paid,Spouse,5,Natural Death,49,Yes,0,Approved,3516340
+LIC47603,54,25,Life,3910388,2275541,Paid,Parent,7,Critical Illness,29,No,1,Rejected,3430913
+LIC38298,29,30,Life,3435192,2861139,Unpaid,Sibling,6,Accident,52,No,0,Rejected,2926039
+LIC88218,20,30,Life,2135090,1519793,Paid,Spouse,5,Accident,54,Yes,0,Approved,1953749
+LIC71847,18,20,Life,9333790,4540512,Paid,Spouse,8,Natural Death,16,Yes,0,Approved,7933656
+LIC54195,50,30,Life,4137270,4994490,Unpaid,Parent,3,Natural Death,49,Yes,0,Pending,2993316
+LIC78004,57,15,Life,6939013,2947706,Paid,Spouse,6,Accident,7,Yes,0,Approved,5204924
+LIC97713,27,20,Life,7289975,3251473,Paid,Child,5,Accident,38,Yes,0,Approved,6469972
+LIC93356,60,15,Life,9005586,1148657,Unpaid,Spouse,8,Natural Death,34,Yes,0,Rejected,6771712
+LIC36192,61,10,Life,1233316,976215,Paid,Child,4,Critical Illness,36,Yes,0,Approved,1051499
+LIC33609,46,15,Life,5019075,3083449,Paid,Parent,8,Accident,9,Yes,0,Approved,4809921
+LIC99287,30,10,Life,4942297,1499991,Paid,Child,10,Critical Illness,44,Yes,0,Approved,3107265
+LIC11088,29,10,Life,4068452,2561910,Paid,Parent,2,Accident,50,Yes,0,Approved,3722903
+LIC55031,48,15,Life,8274037,474528,Paid,Parent,9,Accident,12,Yes,0,Approved,5961103
+LIC80685,63,20,Life,1512743,2585610,Paid,Parent,9,Natural Death,52,Yes,0,Rejected,1093966
+LIC68893,19,30,Life,7620105,2765223,Paid,Child,10,Natural Death,19,Yes,0,Approved,6459154
+LIC33741,68,30,Life,304195,662181,Unpaid,Spouse,10,Critical Illness,32,Yes,0,Rejected,249358
+LIC77300,67,10,Life,7208443,3695525,Paid,Child,6,Natural Death,23,Yes,0,Approved,5420358
+LIC35252,52,10,Life,5476728,1700824,Unpaid,Spouse,4,Natural Death,15,No,0,Rejected,4525064
+LIC71427,40,20,Life,4301036,189227,Paid,Parent,4,Natural Death,3,Yes,1,Pending,2781370
+LIC88766,34,25,Life,9927094,1823055,Paid,Spouse,6,Natural Death,3,Yes,0,Approved,7435385
+LIC76240,43,15,Life,2365251,742137,Paid,Child,5,Critical Illness,49,Yes,0,Approved,1724459
+LIC71530,25,10,Life,7503693,331854,Paid,Spouse,6,Critical Illness,35,Yes,0,Approved,5460160
+LIC26680,46,30,Life,3414850,4924196,Paid,Parent,7,Natural Death,40,Yes,0,Rejected,2165380
+LIC89971,43,20,Life,8183439,710327,Unpaid,Parent,7,Natural Death,27,Yes,0,Rejected,5920140
+LIC69963,27,15,Life,9074883,1707153,Paid,Spouse,9,Accident,28,Yes,0,Approved,7867209
+LIC32568,43,20,Life,8887479,4395398,Paid,Parent,8,Accident,15,No,0,Rejected,7067346
+LIC29803,51,15,Life,8468541,1535255,Paid,Spouse,6,Critical Illness,30,No,0,Rejected,7639809
+LIC49912,68,15,Life,9746263,4206004,Paid,Child,6,Natural Death,35,No,1,Rejected,7657390
+LIC52797,58,10,Life,3149281,1856684,Paid,Parent,5,Natural Death,39,Yes,0,Approved,1915751
+LIC80666,24,20,Life,7556061,1859858,Paid,Spouse,1,Natural Death,43,Yes,0,Approved,5839572
+LIC47802,21,20,Life,1494929,529083,Paid,Sibling,9,Critical Illness,32,Yes,0,Approved,1128680
+LIC43635,67,30,Life,2704594,1444316,Paid,Spouse,9,Accident,59,Yes,0,Approved,2466254
+LIC35597,62,30,Life,1443294,1951740,Paid,Spouse,9,Accident,51,Yes,0,Rejected,1173127
+LIC51150,28,10,Life,3767675,4312627,Paid,Sibling,8,Natural Death,50,Yes,0,Rejected,1997295
+LIC67505,46,10,Life,7911634,4634946,Paid,Spouse,10,Accident,10,Yes,0,Approved,6858763
+LIC47422,53,25,Life,9485424,2345936,Unpaid,Sibling,3,Accident,51,Yes,0,Rejected,8398283
+LIC64688,42,30,Life,2614802,4351400,Paid,Sibling,1,Natural Death,49,Yes,0,Rejected,1699686
+LIC57671,38,15,Life,643031,4691094,Paid,Spouse,8,Natural Death,58,Yes,0,Rejected,377147
+LIC11552,53,20,Life,9679276,2757184,Paid,Child,7,Natural Death,3,Yes,0,Approved,7604760
+LIC56588,27,10,Life,6644345,2962066,Paid,Spouse,5,Natural Death,14,Yes,0,Approved,4239874
+LIC66013,54,20,Life,2990373,3820771,Unpaid,Child,10,Natural Death,7,Yes,0,Rejected,2580133
+LIC17994,26,20,Life,4116643,1590724,Paid,Spouse,7,Natural Death,26,Yes,0,Approved,2626902
+LIC69557,41,25,Life,7261183,2015730,Paid,Spouse,10,Natural Death,8,No,0,Rejected,5918617
+LIC39722,52,30,Life,3487058,4612530,Paid,Spouse,4,Natural Death,27,Yes,0,Rejected,2750613
+LIC59600,66,10,Life,5710493,4370614,Paid,Child,9,Natural Death,3,No,0,Rejected,3217517
+LIC64631,52,20,Life,490998,4133290,Paid,Sibling,10,Critical Illness,27,Yes,1,Rejected,359771
+LIC30351,65,10,Life,5055920,725673,Paid,Parent,2,Natural Death,3,Yes,0,Approved,3075585
+LIC85124,53,15,Life,2028022,4112224,Paid,Parent,9,Accident,34,Yes,0,Rejected,1546928
+LIC15149,35,25,Life,6567712,1938529,Paid,Child,9,Natural Death,44,Yes,0,Approved,4269176
+LIC22384,66,15,Life,1609854,1144316,Paid,Parent,5,Accident,44,Yes,0,Approved,1310271
+LIC63756,56,10,Life,8197043,4350915,Unpaid,Spouse,1,Natural Death,5,Yes,1,Rejected,7034030
+LIC68198,49,10,Life,381360,1686675,Paid,Parent,7,Accident,51,Yes,0,Rejected,287780
+LIC83172,41,30,Life,2644026,756673,Paid,Sibling,10,Natural Death,21,Yes,0,Approved,1814083
+LIC67716,40,20,Life,2715419,851849,Paid,Spouse,10,Accident,45,Yes,0,Approved,2076848
+LIC80081,49,20,Life,5732410,1778665,Unpaid,Child,4,Natural Death,31,Yes,0,Rejected,3657952
+LIC65928,54,15,Life,4338286,1211068,Paid,Parent,9,Accident,52,Yes,0,Approved,3736995
+LIC72349,29,25,Life,9879818,1085891,Unpaid,Sibling,6,Natural Death,4,Yes,0,Rejected,8093466
+LIC25237,66,20,Life,8533100,803494,Paid,Parent,3,Natural Death,11,Yes,0,Approved,5746702
+LIC63340,30,30,Life,7093728,473177,Paid,Spouse,6,Natural Death,58,Yes,0,Approved,5782124
+LIC36842,40,15,Life,3784197,692762,Paid,Spouse,10,Accident,19,Yes,0,Approved,3024895
+LIC71433,42,15,Life,511955,817876,Paid,Spouse,6,Critical Illness,48,Yes,0,Rejected,394011
+LIC42491,52,30,Life,2327599,3754697,Paid,Parent,5,Accident,38,Yes,1,Pending,2178826
+LIC93392,58,25,Life,5133594,1256184,Paid,Spouse,2,Natural Death,19,Yes,0,Approved,4215547
+LIC72471,47,30,Life,5035451,1810511,Paid,Parent,10,Natural Death,51,Yes,0,Approved,3636067
+LIC15521,34,25,Life,4582794,4634074,Paid,Spouse,10,Critical Illness,14,Yes,0,Pending,3527012
+LIC46098,66,30,Life,7523494,3591815,Paid,Spouse,2,Natural Death,22,Yes,0,Approved,4126565
+LIC38084,37,30,Life,6899144,96002,Paid,Child,7,Accident,52,Yes,0,Approved,6134571
+LIC62162,65,10,Life,4898713,4660146,Paid,Parent,2,Critical Illness,5,Yes,0,Approved,3889701
+LIC39705,42,15,Life,8067791,765339,Paid,Spouse,6,Critical Illness,45,Yes,0,Approved,5199962
+LIC59205,39,30,Life,3990328,4189289,Paid,Child,5,Natural Death,59,Yes,0,Rejected,2200266
+LIC29895,30,30,Life,5489730,1834006,Paid,Child,4,Natural Death,52,Yes,0,Approved,3476025
+LIC73414,36,20,Life,4637610,4963478,Unpaid,Spouse,7,Natural Death,6,Yes,0,Rejected,2557177
+LIC24784,66,15,Life,3439536,678889,Paid,Spouse,8,Accident,19,Yes,0,Approved,2693030
+LIC40985,53,20,Life,2526133,2417108,Paid,Parent,4,Natural Death,52,Yes,0,Approved,1448975
+LIC40588,29,15,Life,8148140,4639699,Paid,Child,1,Natural Death,39,Yes,0,Approved,4673725
+LIC33496,58,20,Life,5920626,3894886,Unpaid,Spouse,1,Natural Death,48,Yes,0,Rejected,4615115
+LIC69654,36,30,Life,6421714,975779,Paid,Parent,1,Natural Death,44,Yes,0,Approved,5366439
+LIC21266,29,30,Life,6574825,2579832,Paid,Sibling,1,Accident,17,Yes,0,Approved,4992340
+LIC65191,26,10,Life,5205858,3369151,Unpaid,Child,5,Accident,35,Yes,0,Rejected,4723874
+LIC51291,24,20,Life,7228722,275391,Paid,Child,4,Natural Death,18,Yes,0,Approved,4389132
+LIC27692,45,25,Life,8421252,241387,Paid,Parent,9,Natural Death,13,Yes,0,Approved,7037395
+LIC62332,31,10,Life,9175708,3682632,Paid,Sibling,3,Critical Illness,57,Yes,0,Approved,6377771
+LIC88895,48,20,Life,3615871,4658474,Paid,Parent,7,Natural Death,22,Yes,0,Rejected,2226207
+LIC70372,69,20,Life,2077971,2834067,Paid,Child,8,Accident,40,Yes,1,Rejected,1860908
+LIC92303,36,10,Life,8197488,1424073,Paid,Child,6,Critical Illness,26,Yes,0,Approved,6280497
+LIC91416,64,30,Life,7014612,2585394,Paid,Parent,10,Natural Death,56,No,0,Rejected,5861907
+LIC42783,33,20,Life,5163401,4607220,Unpaid,Spouse,1,Natural Death,18,Yes,0,Rejected,3389613
+LIC16633,22,30,Life,3066757,4422352,Paid,Child,8,Critical Illness,32,Yes,0,Pending,2735019
+LIC56039,52,10,Life,9925529,1474663,Paid,Parent,10,Natural Death,36,Yes,0,Approved,6264561
+LIC66283,29,30,Life,6113318,2519146,Paid,Child,3,Natural Death,3,Yes,0,Approved,3255331
+LIC42765,42,15,Life,6941286,3341070,Paid,Child,8,Natural Death,26,No,0,Rejected,3696222
+LIC10349,69,25,Life,1777969,736268,Paid,Child,4,Natural Death,26,Yes,0,Approved,1397108
+LIC32235,38,20,Life,3851387,851955,Paid,Spouse,8,Accident,11,Yes,0,Approved,2809778
+LIC16740,53,25,Life,1911672,1161009,Paid,Child,1,Critical Illness,24,Yes,0,Approved,1368218
+LIC28624,40,30,Life,6105950,2063148,Paid,Parent,3,Accident,14,Yes,0,Approved,4627016
+LIC83947,33,20,Life,3412883,4517223,Paid,Spouse,6,Natural Death,19,Yes,0,Rejected,1775907
+LIC51975,56,30,Life,3228631,1569593,Paid,Spouse,9,Natural Death,27,No,0,Rejected,1761671
+LIC63823,62,15,Life,7432212,2494291,Paid,Sibling,2,Accident,30,No,0,Rejected,5732799
+LIC77316,59,10,Life,6623959,197745,Paid,Spouse,1,Natural Death,17,Yes,0,Approved,5618156
+LIC83078,56,20,Life,7184297,3842824,Paid,Spouse,10,Accident,32,Yes,1,Rejected,7001982
+LIC22172,31,15,Life,4224733,1780992,Unpaid,Sibling,3,Natural Death,53,Yes,0,Pending,2249663
+LIC19311,48,15,Life,5059221,187686,Paid,Parent,4,Accident,29,Yes,0,Approved,3833817
+LIC69536,22,20,Life,4001250,2117636,Paid,Child,5,Natural Death,24,Yes,0,Approved,3028425
+LIC56299,52,30,Life,9540854,4201923,Paid,Parent,3,Natural Death,12,Yes,0,Approved,5394548
+LIC34115,40,15,Life,219675,2033044,Paid,Spouse,10,Natural Death,33,Yes,0,Rejected,127215
+LIC37991,46,25,Life,8662605,3974221,Paid,Parent,2,Natural Death,29,Yes,0,Approved,4897972
+LIC55505,60,15,Life,9556169,3364344,Unpaid,Child,2,Natural Death,14,No,0,Rejected,4972590
+LIC70087,28,30,Life,686799,99976,Paid,Parent,7,Accident,48,Yes,1,Rejected,522299
+LIC22839,35,30,Life,7010805,2572620,Paid,Child,9,Accident,33,Yes,0,Approved,6420830
+LIC50467,64,25,Life,2438057,2413128,Paid,Child,10,Accident,34,Yes,0,Approved,2172486
+LIC74306,29,15,Life,4664344,3417611,Paid,Child,2,Critical Illness,34,Yes,1,Rejected,3878037
+LIC38324,26,30,Life,766088,4455813,Paid,Child,7,Natural Death,43,Yes,0,Rejected,579829
+LIC69056,27,20,Life,6758947,3692693,Paid,Parent,7,Natural Death,47,Yes,0,Approved,4914687
+LIC19449,61,10,Life,858003,2077320,Paid,Child,7,Natural Death,37,Yes,0,Rejected,449988
+LIC76362,34,10,Life,1005113,1862105,Paid,Child,3,Accident,55,Yes,0,Rejected,874046
+LIC39340,55,10,Life,9522004,1997238,Paid,Child,7,Natural Death,48,Yes,0,Approved,5383890
+LIC29516,24,15,Life,5228035,1445796,Paid,Child,1,Accident,23,Yes,0,Approved,3945482
+LIC42757,63,25,Life,4234464,4859045,Unpaid,Parent,10,Natural Death,12,Yes,0,Rejected,3278999
+LIC77286,30,30,Life,2292101,3611262,Paid,Parent,1,Critical Illness,18,Yes,0,Rejected,1717589
+LIC76126,57,20,Life,6195134,258859,Paid,Child,5,Critical Illness,9,Yes,0,Approved,4733984
+LIC97442,59,20,Life,8703967,4077902,Paid,Sibling,2,Natural Death,6,Yes,0,Approved,5974558
+LIC42800,26,15,Life,6408714,95475,Unpaid,Parent,9,Natural Death,29,Yes,0,Rejected,4645615
+LIC30772,67,10,Life,6962126,3353364,Unpaid,Child,7,Accident,54,Yes,0,Pending,5854426
+LIC58005,44,15,Life,6542057,3289254,Paid,Child,4,Natural Death,57,No,0,Rejected,4496976
+LIC37602,19,25,Life,3741483,1149577,Paid,Sibling,4,Natural Death,27,Yes,0,Approved,2897255
+LIC77377,22,25,Life,1712760,894081,Paid,Child,2,Accident,33,Yes,0,Approved,1496437
+LIC74106,46,30,Life,3757689,4673037,Paid,Parent,5,Natural Death,13,Yes,0,Rejected,2009247
+LIC76014,54,30,Life,2063236,3745727,Paid,Child,4,Accident,50,Yes,0,Rejected,1661994
+LIC61069,55,25,Life,8063426,1652970,Paid,Child,1,Accident,22,No,0,Pending,7666219
+LIC96203,36,25,Life,650930,1581064,Paid,Spouse,8,Natural Death,38,Yes,1,Rejected,513818
+LIC48204,25,25,Life,7602324,4461887,Paid,Child,3,Natural Death,56,Yes,0,Approved,5095186
+LIC97597,65,15,Life,8146232,277189,Paid,Sibling,6,Natural Death,56,Yes,0,Approved,4774961
+LIC86071,62,25,Life,3698408,2126198,Unpaid,Child,4,Accident,57,No,0,Rejected,3233349
+LIC83071,18,20,Life,5603252,1518919,Paid,Child,9,Natural Death,19,No,0,Rejected,4651086
+LIC74710,39,10,Life,291006,3331941,Paid,Sibling,7,Critical Illness,47,Yes,0,Rejected,218627
+LIC51778,69,25,Life,4351785,2700324,Paid,Child,9,Natural Death,13,Yes,0,Approved,2998004
+LIC38471,34,10,Life,888725,3460580,Paid,Child,10,Natural Death,32,Yes,0,Rejected,601546
+LIC91102,24,15,Life,9377376,3735104,Paid,Parent,3,Natural Death,37,Yes,0,Approved,7872174
+LIC67805,42,10,Life,406487,1470858,Paid,Parent,1,Natural Death,43,Yes,0,Rejected,280482
+LIC25143,62,15,Life,6589308,1798982,Unpaid,Spouse,5,Natural Death,40,No,0,Rejected,4833802
+LIC39048,21,20,Life,3837820,1495065,Paid,Child,3,Natural Death,24,Yes,0,Approved,2648154
+LIC68601,53,15,Life,3484321,4946799,Paid,Child,6,Natural Death,55,No,0,Rejected,2718838
+LIC12385,23,15,Life,7218523,128077,Paid,Spouse,8,Natural Death,45,Yes,0,Approved,4874052
+LIC47061,48,30,Life,878841,4559322,Paid,Child,4,Natural Death,50,Yes,0,Pending,593406
+LIC29314,36,25,Life,5620712,1691232,Paid,Child,5,Accident,53,Yes,0,Approved,4732601
+LIC16444,61,25,Life,3652501,4495818,Paid,Spouse,5,Natural Death,29,Yes,0,Rejected,2520281
+LIC28243,56,20,Life,8633840,4145077,Paid,Child,4,Natural Death,39,Yes,0,Approved,4833003
+LIC58266,44,20,Life,2645840,834192,Paid,Spouse,4,Accident,48,Yes,0,Approved,2483973
+LIC42396,27,25,Life,5651973,4680232,Paid,Child,4,Natural Death,51,No,0,Rejected,4940323
+LIC24066,43,30,Life,1579904,970114,Paid,Parent,4,Accident,37,Yes,0,Approved,1497918
+LIC87551,36,25,Life,7553172,651891,Paid,Parent,4,Natural Death,6,Yes,0,Approved,5533906
+LIC72942,56,30,Life,1637188,3579921,Paid,Spouse,5,Natural Death,18,Yes,0,Rejected,1306745
+LIC78513,20,20,Life,1856321,2232926,Paid,Spouse,2,Critical Illness,18,Yes,0,Rejected,1490856
+LIC21560,62,10,Life,738645,2535670,Paid,Spouse,2,Natural Death,23,Yes,0,Rejected,617389
+LIC62386,30,20,Life,5554552,3394250,Unpaid,Child,9,Accident,28,Yes,0,Rejected,4882473
+LIC33733,67,20,Life,4725121,3416085,Paid,Spouse,2,Natural Death,59,Yes,0,Approved,3888700
+LIC71501,45,15,Life,6032801,4656976,Paid,Child,6,Accident,38,Yes,0,Approved,5004991
+LIC78592,37,15,Life,7111855,4073278,Unpaid,Spouse,2,Critical Illness,21,Yes,0,Rejected,4504132
+LIC63407,45,15,Life,6750091,587977,Paid,Parent,5,Natural Death,19,No,0,Rejected,5009516
+LIC97623,25,15,Life,7990574,2049014,Paid,Spouse,4,Accident,47,Yes,0,Approved,7431082
+LIC27170,58,30,Life,3566823,3753292,Paid,Spouse,7,Natural Death,28,Yes,0,Rejected,3010407
+LIC44033,56,25,Life,7570683,1608141,Paid,Parent,7,Accident,24,Yes,0,Approved,6971813
+LIC67453,18,10,Life,2367354,3718280,Paid,Spouse,6,Natural Death,57,Yes,0,Rejected,1901883
+LIC56912,20,20,Life,9685961,2773408,Paid,Spouse,10,Critical Illness,58,Yes,0,Approved,8430292
+LIC47696,30,30,Life,6639522,1898058,Paid,Child,5,Natural Death,30,Yes,0,Approved,5832258
+LIC72169,45,10,Life,5247999,4834808,Paid,Child,1,Natural Death,3,Yes,0,Approved,3311657
+LIC39866,66,30,Life,4585010,2209173,Unpaid,Parent,3,Critical Illness,46,Yes,0,Rejected,3844799
+LIC32121,42,30,Life,5018750,4704419,Paid,Spouse,9,Accident,38,Yes,0,Approved,4384318
+LIC80952,50,20,Life,5191536,92291,Unpaid,Child,1,Natural Death,45,Yes,0,Rejected,3158029
+LIC53368,55,25,Life,9412863,4672580,Paid,Spouse,5,Natural Death,39,Yes,0,Approved,6020326
+LIC54718,23,15,Life,3671750,4639058,Paid,Spouse,2,Natural Death,4,Yes,0,Rejected,2501275
+LIC56750,61,25,Life,4675156,4547968,Paid,Parent,4,Natural Death,19,Yes,0,Approved,2990160
+LIC66624,62,20,Life,2965331,2172827,Paid,Parent,1,Natural Death,42,Yes,0,Approved,2604792
+LIC29296,49,20,Life,8270297,4917951,Paid,Spouse,3,Accident,40,Yes,0,Approved,6964058
+LIC54179,62,20,Life,9176766,2118671,Paid,Child,10,Natural Death,23,Yes,0,Approved,5405598
+LIC13213,64,10,Life,2830723,758672,Paid,Spouse,7,Accident,11,Yes,0,Approved,2228971
+LIC52662,38,25,Life,1065139,387369,Unpaid,Parent,10,Accident,15,No,0,Rejected,965987
+LIC69994,33,25,Life,7743159,4026974,Paid,Spouse,3,Natural Death,13,Yes,0,Approved,4560310
+LIC13839,38,30,Life,5584935,3542963,Paid,Spouse,4,Natural Death,18,Yes,0,Approved,3039851
+LIC69441,28,30,Life,3101717,4557167,Paid,Child,2,Natural Death,18,Yes,1,Rejected,2203670
+LIC64736,54,30,Life,6485939,2277039,Paid,Child,3,Natural Death,4,Yes,0,Approved,4344182
+LIC50352,53,20,Life,7016525,346063,Paid,Child,9,Accident,44,Yes,0,Approved,6868164
+LIC29083,52,25,Life,2411738,1433875,Paid,Spouse,3,Natural Death,46,Yes,0,Approved,1883189
+LIC39011,36,20,Life,5892796,1926336,Paid,Spouse,5,Accident,10,Yes,0,Approved,5344246
+LIC10029,37,10,Life,8878376,4006778,Unpaid,Child,2,Natural Death,45,No,0,Rejected,7798902
+LIC97644,35,30,Life,7022567,4803267,Paid,Spouse,4,Natural Death,44,Yes,0,Approved,6062965
+LIC42969,64,20,Life,2839929,2937757,Paid,Parent,7,Natural Death,15,Yes,0,Rejected,1740534
+LIC34185,58,20,Life,3333211,2518665,Paid,Spouse,7,Natural Death,59,Yes,0,Approved,2223283
+LIC94898,66,10,Life,7640449,2959984,Paid,Child,3,Natural Death,19,Yes,0,Approved,4422042
+LIC75142,31,15,Life,1926199,742924,Paid,Child,5,Natural Death,41,Yes,1,Rejected,1284793
+LIC80176,32,25,Life,5271915,2620115,Paid,Spouse,1,Critical Illness,26,Yes,0,Approved,4087363
+LIC98928,48,15,Life,643945,1711655,Unpaid,Child,10,Accident,5,Yes,0,Pending,555839
+LIC27712,18,30,Life,7582003,4722412,Paid,Parent,10,Natural Death,32,Yes,0,Approved,5129947
+LIC74493,20,20,Life,6510114,3150498,Paid,Spouse,10,Natural Death,54,Yes,0,Approved,5187878
+LIC75000,33,10,Life,221253,4839125,Unpaid,Sibling,1,Natural Death,15,Yes,0,Rejected,148192
+LIC12543,40,10,Life,3803110,4720432,Paid,Child,5,Natural Death,21,Yes,0,Rejected,2356899
+LIC24564,28,25,Life,2476787,1073920,Paid,Spouse,10,Natural Death,9,Yes,0,Approved,1936404
+LIC36538,29,15,Life,7890840,3861666,Paid,Child,9,Natural Death,11,Yes,1,Rejected,6521580
+LIC62835,27,25,Life,6701553,3869712,Paid,Spouse,1,Natural Death,21,Yes,0,Approved,5538664
+LIC79013,49,20,Life,9538770,1083668,Paid,Parent,1,Natural Death,47,Yes,0,Approved,6698280
+LIC86496,33,25,Life,1474634,2523199,Paid,Parent,4,Natural Death,56,Yes,1,Rejected,851269
+LIC21420,25,10,Life,2955063,347675,Paid,Parent,4,Natural Death,42,Yes,0,Approved,1831340
+LIC98775,55,10,Life,1428807,758175,Paid,Sibling,2,Accident,24,Yes,0,Approved,1118673
+LIC37374,29,30,Life,8711383,3725002,Paid,Parent,9,Natural Death,20,Yes,0,Approved,6256924
+LIC34949,41,30,Life,5363515,1917306,Paid,Child,9,Natural Death,25,Yes,0,Approved,3096221
+LIC80886,45,20,Life,7801748,313625,Paid,Spouse,2,Natural Death,4,Yes,1,Rejected,4758042
+LIC85133,25,15,Life,4663158,892840,Paid,Child,9,Critical Illness,52,Yes,0,Approved,3127138
+LIC85920,45,25,Life,9003208,4444643,Paid,Spouse,6,Critical Illness,52,Yes,0,Approved,7218777
+LIC39638,53,20,Life,6381422,175355,Paid,Parent,8,Accident,13,No,0,Rejected,4666367
+LIC43903,43,30,Life,2469070,4272102,Paid,Child,10,Natural Death,33,Yes,0,Rejected,1547278
+LIC39591,25,25,Life,4613359,665937,Unpaid,Spouse,4,Natural Death,35,Yes,0,Rejected,2470760
+LIC52014,67,30,Life,7840167,1425607,Paid,Spouse,2,Accident,16,Yes,0,Approved,7662997
+LIC46183,45,25,Life,3031569,69477,Paid,Spouse,2,Natural Death,18,Yes,1,Pending,2282629
+LIC42987,45,15,Life,7522153,3606210,Paid,Child,9,Natural Death,13,Yes,0,Approved,4321343
+LIC64192,54,20,Life,2719507,2537111,Paid,Child,1,Critical Illness,35,Yes,0,Approved,2506246
+LIC52810,58,25,Life,1456715,2059606,Paid,Child,7,Natural Death,9,Yes,0,Rejected,1065038
+LIC29218,53,10,Life,8668865,1609757,Unpaid,Child,3,Natural Death,33,Yes,0,Rejected,5263306
+LIC92366,44,10,Life,1726534,4649409,Paid,Child,3,Natural Death,50,Yes,0,Rejected,991863
+LIC93687,34,25,Life,1024143,3482207,Paid,Spouse,2,Natural Death,48,No,0,Pending,563827
+LIC73547,26,25,Life,7546562,4517890,Paid,Spouse,10,Natural Death,49,Yes,0,Approved,4148370
+LIC57839,50,25,Life,4002986,1931297,Unpaid,Child,6,Accident,16,Yes,0,Rejected,3610440
+LIC87467,37,10,Life,571616,873759,Paid,Child,10,Accident,30,Yes,0,Rejected,416993
+LIC48426,30,10,Life,2160155,3080855,Unpaid,Spouse,2,Natural Death,55,Yes,0,Rejected,1877523
+LIC69219,45,25,Life,9363766,4579275,Paid,Spouse,10,Critical Illness,45,Yes,0,Approved,7890234
+LIC90815,65,30,Life,2910527,181184,Paid,Spouse,4,Natural Death,18,Yes,0,Approved,2331002
+LIC73016,46,30,Life,1968967,1185627,Paid,Child,10,Natural Death,21,Yes,0,Approved,1611796
+LIC74941,30,15,Life,9504991,2297805,Paid,Spouse,9,Accident,19,Yes,0,Approved,7053209
+LIC71030,63,20,Life,8570043,295300,Paid,Child,9,Accident,28,Yes,0,Approved,6709847
+LIC45400,52,30,Life,479215,634010,Paid,Parent,6,Accident,8,No,0,Rejected,365007
+LIC43563,23,10,Life,3043236,142036,Paid,Spouse,4,Critical Illness,45,Yes,0,Approved,2564336
+LIC64853,35,30,Life,7579933,903392,Paid,Sibling,7,Accident,51,Yes,0,Approved,6307335
+LIC45642,68,15,Life,8861957,331696,Paid,Child,1,Critical Illness,11,Yes,0,Approved,7416790
+LIC99369,22,15,Life,6353973,3712340,Paid,Child,4,Natural Death,52,No,0,Rejected,4108757
+LIC33185,64,20,Life,6235218,1240456,Paid,Child,5,Accident,19,Yes,0,Approved,4548585
+LIC89561,42,30,Life,2160584,4479723,Paid,Child,8,Critical Illness,33,Yes,0,Rejected,1387704
+LIC54877,19,10,Life,6423754,1040029,Paid,Child,2,Accident,14,No,1,Rejected,4768231
+LIC49085,27,10,Life,5785709,204692,Paid,Child,5,Natural Death,25,No,0,Pending,4781216
+LIC39825,47,25,Life,778688,4507335,Paid,Spouse,6,Natural Death,56,Yes,0,Rejected,622106
+LIC16846,67,10,Life,4426156,2441098,Paid,Spouse,5,Natural Death,56,Yes,0,Approved,2416131
+LIC83673,62,20,Life,5955892,1707888,Paid,Spouse,9,Natural Death,7,Yes,1,Pending,3280807
+LIC13983,22,20,Life,8183372,2635917,Paid,Spouse,10,Critical Illness,45,Yes,0,Approved,7039149
+LIC12914,50,10,Life,8327747,4887231,Paid,Spouse,1,Natural Death,38,Yes,0,Approved,5065159
+LIC24589,18,10,Life,4427995,1874964,Paid,Spouse,3,Natural Death,38,Yes,0,Approved,2749674
+LIC27196,35,25,Life,7537694,1438509,Paid,Parent,2,Critical Illness,5,Yes,0,Approved,5495389
+LIC36218,49,10,Life,9121334,3804542,Paid,Parent,3,Natural Death,26,Yes,1,Pending,7287174
+LIC15723,64,25,Life,4152255,2548214,Paid,Sibling,10,Natural Death,57,Yes,0,Approved,2266615
+LIC53580,66,25,Life,4017242,4728083,Paid,Child,9,Natural Death,59,Yes,0,Rejected,2411178
+LIC52474,28,10,Life,5190488,4814812,Paid,Parent,9,Accident,19,Yes,1,Rejected,4857943
+LIC97508,38,15,Life,439968,4623574,Paid,Parent,10,Natural Death,41,Yes,0,Rejected,229634
+LIC68116,43,15,Life,8877571,4158502,Paid,Child,2,Critical Illness,28,Yes,0,Approved,5727317
+LIC66816,42,25,Life,2792536,1618146,Paid,Spouse,3,Natural Death,6,No,1,Rejected,1457517
+LIC30926,39,10,Life,5704381,533455,Paid,Sibling,4,Natural Death,57,Yes,0,Approved,3132847
+LIC60503,44,15,Life,719165,4086405,Unpaid,Child,9,Natural Death,47,Yes,0,Rejected,396153
+LIC98217,66,10,Life,4614084,597219,Paid,Child,3,Accident,14,Yes,1,Rejected,3706522
+LIC27139,30,10,Life,3640866,2236268,Paid,Spouse,7,Natural Death,3,Yes,0,Approved,3113540
+LIC97232,50,10,Life,4078363,4495975,Paid,Spouse,3,Natural Death,23,Yes,0,Rejected,2913120
+LIC81535,51,30,Life,1227557,4037793,Paid,Parent,7,Natural Death,21,Yes,0,Rejected,876828
+LIC24338,58,10,Life,7635697,1674777,Paid,Child,7,Accident,23,Yes,0,Approved,5508362
+LIC37368,52,30,Life,6098885,2921656,Paid,Spouse,9,Natural Death,54,Yes,0,Approved,3983439
+LIC35209,18,25,Life,7801723,4758569,Paid,Spouse,2,Accident,20,Yes,0,Approved,6711964
+LIC47174,38,15,Life,8146155,3905933,Paid,Child,6,Accident,45,Yes,0,Approved,7844129
+LIC71297,65,15,Life,5888238,4872684,Unpaid,Child,9,Natural Death,54,Yes,0,Rejected,5121860
+LIC91112,23,15,Life,9794731,2376729,Paid,Spouse,2,Natural Death,5,Yes,0,Approved,8376108
+LIC54101,45,15,Life,6903560,3957129,Paid,Parent,2,Natural Death,51,Yes,0,Approved,5989488
+LIC94732,34,15,Life,1985559,145556,Paid,Spouse,5,Natural Death,46,Yes,0,Approved,1228675
+LIC80696,22,15,Life,8897057,1947883,Paid,Spouse,10,Natural Death,34,Yes,0,Approved,6702400
+LIC74317,48,15,Life,733634,3519992,Paid,Child,10,Natural Death,12,Yes,0,Pending,429409
+LIC54889,22,25,Life,4132747,1605537,Paid,Spouse,10,Natural Death,42,Yes,0,Approved,2480074
+LIC79309,55,10,Life,8778845,702755,Paid,Parent,8,Natural Death,17,Yes,0,Approved,5029955
+LIC36478,20,20,Life,8302873,3716344,Paid,Parent,9,Natural Death,7,Yes,0,Approved,4760330
+LIC96221,40,30,Life,9444655,3576362,Paid,Parent,2,Natural Death,6,Yes,0,Approved,8180592
+LIC95142,54,20,Life,4823636,793088,Paid,Spouse,5,Accident,30,Yes,0,Approved,4014058
+LIC56502,54,20,Life,7756855,4894747,Paid,Spouse,7,Critical Illness,55,No,0,Rejected,7121438
+LIC15542,27,10,Life,5534233,2645834,Unpaid,Spouse,6,Critical Illness,54,Yes,0,Pending,5080886
+LIC19408,27,10,Life,1606368,109778,Paid,Child,6,Natural Death,53,Yes,0,Approved,920390
+LIC47958,36,10,Life,7041300,1144409,Paid,Parent,7,Natural Death,55,Yes,0,Approved,4574535
+LIC11471,34,15,Life,9434082,2703528,Paid,Parent,3,Natural Death,6,Yes,0,Approved,8171434
+LIC64723,38,25,Life,5985267,4154399,Paid,Parent,3,Natural Death,17,Yes,0,Approved,4456713
+LIC22478,31,15,Life,1424744,1563083,Paid,Sibling,10,Natural Death,19,Yes,0,Rejected,854993
+LIC66998,26,25,Life,6170226,3392103,Paid,Parent,9,Accident,46,Yes,0,Approved,4862918
+LIC10373,63,25,Life,5062894,2223513,Unpaid,Spouse,8,Natural Death,5,Yes,0,Rejected,3814019
+LIC47930,18,20,Life,2331018,1448949,Paid,Spouse,5,Natural Death,12,No,0,Rejected,2043822
+LIC26173,68,20,Life,8410710,572154,Paid,Child,6,Critical Illness,49,Yes,0,Approved,5794790
+LIC77644,62,25,Life,3689429,3518582,Paid,Spouse,10,Natural Death,44,Yes,0,Approved,1963652
+LIC71795,30,25,Life,7088260,1061930,Paid,Spouse,1,Natural Death,58,Yes,0,Approved,4450369
+LIC14441,21,15,Life,6678443,1129525,Paid,Child,10,Natural Death,25,Yes,0,Approved,4972861
+LIC93091,18,15,Life,494746,1835818,Paid,Parent,1,Natural Death,20,Yes,0,Rejected,321423
+LIC34498,66,20,Life,5910754,3001720,Paid,Spouse,4,Accident,3,Yes,0,Approved,4595936
+LIC51885,57,10,Life,5632019,1210117,Paid,Parent,2,Natural Death,37,No,0,Rejected,3377473
+LIC25133,49,25,Life,4552892,2132963,Paid,Parent,7,Natural Death,55,Yes,0,Approved,2695007
+LIC40336,51,15,Life,1902159,4306146,Unpaid,Child,2,Accident,33,Yes,0,Rejected,1777076
+LIC48476,45,20,Life,3957985,2635171,Paid,Spouse,10,Accident,46,Yes,0,Approved,3836887
+LIC12027,48,15,Life,4002177,1331506,Paid,Spouse,2,Critical Illness,3,Yes,0,Approved,3710975
+LIC42439,25,25,Life,8712558,339134,Paid,Parent,5,Accident,5,Yes,0,Approved,6774492
+LIC53968,56,25,Life,1353224,2818705,Paid,Parent,4,Natural Death,5,Yes,0,Rejected,788150
+LIC18434,43,30,Life,2850235,4374660,Paid,Parent,8,Natural Death,39,Yes,0,Rejected,1709261
+LIC63701,51,10,Life,4940039,2916069,Paid,Child,4,Natural Death,21,Yes,0,Approved,3101607
+LIC25480,20,30,Life,8499350,787090,Paid,Spouse,6,Natural Death,31,Yes,0,Approved,6780787
+LIC52607,67,20,Life,9893374,964565,Paid,Spouse,5,Accident,27,Yes,0,Approved,8687968
+LIC94516,29,15,Life,2503554,3885598,Paid,Parent,2,Accident,35,Yes,1,Rejected,2189305
+LIC25442,18,20,Life,4220120,1102425,Unpaid,Spouse,8,Natural Death,38,Yes,0,Rejected,2592542
+LIC56663,61,25,Life,3146862,827567,Paid,Spouse,2,Natural Death,31,Yes,0,Approved,2472224
+LIC10072,22,30,Life,2876517,2766207,Paid,Child,9,Natural Death,28,Yes,0,Approved,2119605
+LIC59308,47,30,Life,4507086,1799736,Paid,Spouse,9,Critical Illness,6,Yes,1,Rejected,3702710
+LIC61183,47,30,Life,7531006,1620234,Paid,Spouse,3,Natural Death,51,Yes,0,Approved,6025773
+LIC92614,34,20,Life,9215828,101707,Paid,Child,4,Accident,16,Yes,0,Approved,8403302
+LIC36075,65,25,Life,8529442,330833,Paid,Spouse,8,Accident,52,Yes,0,Approved,7777432
+LIC51648,64,15,Life,6369912,3749100,Paid,Spouse,9,Critical Illness,29,Yes,0,Approved,4224722
+LIC67382,40,15,Life,9031924,1138963,Paid,Parent,3,Accident,35,Yes,0,Approved,7530944
+LIC67518,32,20,Life,3717741,1927145,Paid,Parent,5,Accident,24,Yes,0,Approved,2748231
+LIC67438,54,30,Life,6368563,2333785,Paid,Spouse,8,Natural Death,50,Yes,0,Approved,5454990
+LIC87630,38,10,Life,3656653,4044420,Paid,Parent,3,Natural Death,5,No,0,Rejected,2728465
+LIC95667,31,20,Life,5629219,884874,Paid,Spouse,7,Natural Death,25,Yes,0,Approved,2973294
+LIC54499,19,20,Life,675595,939493,Paid,Child,8,Natural Death,23,No,0,Pending,363060
+LIC49925,28,25,Life,2088806,828799,Paid,Parent,10,Critical Illness,43,Yes,0,Approved,1776601
+LIC42773,68,15,Life,2348091,3583716,Paid,Parent,3,Natural Death,25,Yes,0,Rejected,2011256
+LIC91561,56,20,Life,4161676,3557447,Paid,Parent,2,Critical Illness,6,Yes,0,Approved,3786320
+LIC82903,55,20,Life,1960462,929459,Paid,Spouse,10,Natural Death,23,Yes,0,Approved,1475470
+LIC87278,51,30,Life,4258848,2231533,Paid,Spouse,7,Natural Death,39,Yes,0,Approved,2792962
+LIC85958,55,30,Life,1009178,1872744,Paid,Parent,9,Critical Illness,45,Yes,0,Pending,751449
+LIC21264,67,10,Life,8132310,2341136,Paid,Spouse,1,Natural Death,33,Yes,0,Approved,6068041
+LIC27669,51,25,Life,4977402,3691644,Paid,Spouse,3,Natural Death,23,Yes,0,Approved,2665058
+LIC95255,35,10,Life,7134106,3893139,Paid,Parent,5,Natural Death,28,Yes,0,Approved,4848184
+LIC37479,47,30,Life,7686327,3143510,Paid,Parent,3,Accident,43,Yes,0,Approved,5696287
+LIC84470,32,15,Life,2762605,4982400,Paid,Parent,1,Natural Death,37,Yes,0,Rejected,2317859
+LIC22833,44,30,Life,921037,4235224,Paid,Spouse,7,Natural Death,40,Yes,0,Rejected,725517
+LIC57980,68,25,Life,5707683,4497395,Paid,Parent,7,Natural Death,26,Yes,0,Approved,4017187
+LIC54666,51,30,Life,6617954,902050,Unpaid,Spouse,10,Accident,13,Yes,0,Rejected,5456607
+LIC27288,69,25,Life,1221469,2411216,Paid,Spouse,8,Accident,43,Yes,0,Rejected,1041619
+LIC69781,55,25,Life,6956350,2617587,Paid,Child,5,Natural Death,31,Yes,0,Approved,5397068
+LIC59771,50,25,Life,5979277,4845464,Unpaid,Spouse,10,Natural Death,49,Yes,0,Rejected,4062726
+LIC14438,41,25,Life,3092371,314237,Unpaid,Spouse,5,Accident,57,Yes,0,Rejected,2260972
+LIC33963,32,25,Life,7170199,4519353,Paid,Child,5,Natural Death,5,Yes,0,Approved,4892725
+LIC23856,47,15,Life,663001,4890351,Paid,Spouse,1,Natural Death,3,No,0,Rejected,543570
+LIC82442,59,10,Life,6211493,2564719,Paid,Spouse,10,Natural Death,54,Yes,0,Approved,4128866
+LIC11741,68,20,Life,3022136,1958911,Paid,Spouse,5,Critical Illness,56,Yes,0,Approved,2038475
+LIC74970,34,10,Life,715693,4052981,Paid,Child,6,Natural Death,21,No,0,Rejected,601085
+LIC93583,22,25,Life,2836722,1469920,Paid,Child,1,Natural Death,48,Yes,0,Approved,1886363
+LIC25344,46,15,Life,8018114,2229441,Paid,Parent,7,Accident,51,Yes,0,Approved,6713301
+LIC95461,21,30,Life,439017,2787946,Unpaid,Parent,1,Accident,24,Yes,0,Rejected,340729
+LIC59502,27,15,Life,614994,3798529,Paid,Child,2,Natural Death,16,Yes,0,Rejected,521453
+LIC25974,34,25,Life,1141768,3608818,Paid,Parent,2,Natural Death,51,Yes,0,Rejected,820851
+LIC26181,27,15,Life,5912044,1499466,Paid,Spouse,5,Accident,59,Yes,0,Approved,5349092
+LIC26457,34,15,Life,8243846,1411236,Paid,Spouse,10,Critical Illness,16,Yes,0,Approved,5918625
+LIC33560,37,25,Life,1276941,2138062,Paid,Parent,7,Accident,46,No,0,Rejected,1221797
+LIC76717,41,15,Life,665982,2406632,Paid,Spouse,1,Natural Death,18,Yes,1,Rejected,521836
+LIC71081,22,20,Life,2738568,1884907,Paid,Sibling,10,Natural Death,35,Yes,0,Approved,2300025
+LIC84456,51,20,Life,473146,3911774,Paid,Child,1,Critical Illness,15,Yes,1,Pending,293896
+LIC64301,23,15,Life,5653174,3683795,Paid,Parent,1,Accident,40,Yes,0,Approved,4126312
+LIC47366,19,30,Life,6324152,3527084,Unpaid,Child,6,Natural Death,51,Yes,0,Rejected,5430183
+LIC81865,30,25,Life,1364795,4377802,Paid,Child,2,Natural Death,14,Yes,0,Rejected,939103
+LIC34969,60,20,Life,9977938,3449752,Paid,Spouse,1,Accident,57,Yes,0,Approved,8212412
+LIC73384,60,30,Life,7330030,3850986,Paid,Parent,6,Natural Death,53,Yes,1,Pending,4601894
+LIC82587,65,15,Life,2877747,773858,Paid,Child,2,Natural Death,40,Yes,0,Approved,2235453
+LIC52419,28,30,Life,2609381,2868907,Paid,Sibling,6,Natural Death,41,Yes,0,Rejected,2240524
+LIC44887,68,10,Life,7226492,94816,Paid,Spouse,10,Natural Death,35,Yes,1,Rejected,4672409
+LIC19694,64,20,Life,8509411,54138,Paid,Spouse,8,Natural Death,35,Yes,0,Approved,5749364
+LIC64193,40,15,Life,7059216,4213960,Paid,Spouse,2,Accident,31,Yes,0,Approved,5309748
+LIC23574,33,25,Life,3143295,3286904,Paid,Child,9,Natural Death,7,Yes,0,Rejected,1773592
+LIC93778,48,15,Life,3483616,3914044,Paid,Parent,8,Natural Death,8,Yes,0,Rejected,2627015
+LIC57267,28,25,Life,277175,271552,Paid,Spouse,10,Natural Death,33,Yes,0,Approved,194978
+LIC61582,33,15,Life,2278808,93764,Paid,Child,1,Natural Death,18,Yes,0,Approved,1770193
+LIC70245,25,30,Life,1557453,2270182,Paid,Spouse,7,Natural Death,33,Yes,0,Rejected,879255
+LIC91914,21,30,Life,3211786,1947951,Paid,Child,10,Natural Death,27,Yes,0,Approved,2259325
+LIC79910,57,30,Life,295028,366462,Paid,Parent,6,Accident,50,Yes,0,Rejected,266429
+LIC39879,21,10,Life,1758242,939855,Paid,Spouse,6,Natural Death,48,Yes,1,Rejected,1280940
+LIC59821,42,25,Life,4519453,1464718,Paid,Child,6,Natural Death,35,Yes,0,Approved,2759890
+LIC90364,20,30,Life,5148008,2207280,Paid,Sibling,6,Natural Death,15,Yes,0,Approved,2789010
+LIC69269,49,10,Life,5645315,858301,Paid,Parent,10,Natural Death,54,No,0,Rejected,4757831
+LIC58882,20,25,Life,8752442,4230266,Paid,Child,7,Critical Illness,12,Yes,0,Approved,7859347
+LIC30583,44,15,Life,2567555,4396657,Paid,Child,3,Natural Death,26,Yes,0,Pending,1391011
+LIC85212,46,10,Life,9818395,162935,Paid,Spouse,6,Critical Illness,12,Yes,0,Approved,6271422
+LIC20112,49,20,Life,3212359,4101889,Paid,Child,3,Natural Death,43,Yes,0,Rejected,2210395
+LIC97822,67,10,Life,9914177,1388306,Paid,Parent,7,Accident,33,Yes,0,Approved,8631366
+LIC66966,68,10,Life,2614165,2200205,Paid,Child,7,Natural Death,15,Yes,0,Approved,2126502
+LIC55068,36,25,Life,7404776,4330650,Unpaid,Spouse,8,Accident,5,No,0,Rejected,6713142
+LIC21638,38,15,Life,3408823,4573535,Paid,Spouse,2,Natural Death,52,No,0,Rejected,1866014
+LIC15585,22,20,Life,7657918,4650145,Unpaid,Spouse,9,Natural Death,54,Yes,0,Rejected,5579059
+LIC46123,35,30,Life,5251646,4802989,Unpaid,Spouse,5,Accident,36,Yes,0,Rejected,4085148
+LIC20227,45,30,Life,3825654,1419391,Paid,Spouse,9,Accident,51,Yes,0,Approved,3629525
+LIC85558,59,10,Life,485711,4360518,Paid,Child,10,Natural Death,30,Yes,1,Rejected,289269
+LIC59450,39,25,Life,5478172,2632153,Unpaid,Spouse,5,Natural Death,21,Yes,0,Rejected,4250111
+LIC56127,38,25,Life,9711997,903329,Paid,Spouse,7,Natural Death,25,Yes,0,Approved,5535013
+LIC71853,23,30,Life,7112880,1780085,Paid,Child,9,Accident,47,Yes,0,Approved,6628768
+LIC26293,18,20,Life,775919,2076110,Paid,Spouse,4,Natural Death,34,Yes,0,Rejected,651769
+LIC56787,22,15,Life,3531106,3134562,Paid,Spouse,2,Natural Death,15,Yes,0,Approved,2495650
+LIC47542,58,20,Life,9441354,4645130,Paid,Spouse,9,Accident,35,No,0,Rejected,8512723
+LIC21331,29,15,Life,622381,486542,Paid,Spouse,2,Critical Illness,36,Yes,0,Approved,569387
+LIC60939,43,30,Life,1176433,4616701,Paid,Child,3,Accident,35,Yes,0,Rejected,916819
+LIC39439,63,15,Life,8422462,4189394,Paid,Spouse,10,Accident,58,Yes,0,Approved,7137287
+LIC12421,51,25,Life,5100164,3030672,Unpaid,Parent,2,Accident,7,No,0,Rejected,4861110
+LIC89144,66,10,Life,6536356,2112087,Paid,Sibling,3,Natural Death,58,Yes,0,Approved,4552018
+LIC86071,31,10,Life,5879042,476674,Paid,Parent,6,Natural Death,5,Yes,0,Approved,3884479
+LIC94754,43,30,Life,601067,132409,Paid,Child,3,Accident,9,Yes,0,Approved,486136
+LIC75920,62,25,Life,7294176,3678104,Paid,Parent,10,Natural Death,26,Yes,0,Approved,5079775
+LIC58430,44,20,Life,660796,4943180,Paid,Child,8,Critical Illness,24,No,0,Rejected,456431
+LIC36572,26,25,Life,7940616,2045141,Unpaid,Spouse,6,Natural Death,47,Yes,0,Pending,4971611
+LIC97245,43,10,Life,6194376,3875258,Paid,Spouse,7,Natural Death,25,Yes,0,Approved,3817727
+LIC97487,64,10,Life,5489283,3549701,Paid,Parent,1,Critical Illness,32,Yes,0,Approved,4578643
+LIC36573,39,25,Life,6058338,1977716,Paid,Spouse,3,Accident,20,Yes,0,Approved,5389125
+LIC63285,64,25,Life,5189904,1971672,Paid,Spouse,3,Natural Death,34,Yes,0,Approved,3198649
+LIC84577,47,10,Life,9592609,1242503,Unpaid,Parent,2,Accident,58,Yes,0,Rejected,7762081
+LIC99280,60,20,Life,512023,1183754,Paid,Parent,7,Accident,55,Yes,0,Rejected,476036
+LIC11605,65,30,Life,6470016,2953609,Paid,Spouse,9,Natural Death,9,Yes,0,Approved,4806933
+LIC18063,34,30,Life,7520583,1496250,Paid,Child,4,Natural Death,35,Yes,0,Approved,4835264
+LIC75927,43,25,Life,8022636,1693707,Unpaid,Spouse,5,Accident,7,Yes,0,Rejected,5814102
+LIC85711,53,30,Life,3377902,4943091,Paid,Parent,3,Critical Illness,51,Yes,0,Rejected,2326481
+LIC29367,18,10,Life,955111,3850315,Paid,Spouse,9,Natural Death,30,Yes,0,Rejected,804667
+LIC34257,25,10,Life,2520715,3201396,Paid,Spouse,4,Critical Illness,10,Yes,0,Rejected,2300515
+LIC58580,66,25,Life,2434805,3418270,Unpaid,Parent,5,Critical Illness,17,Yes,0,Rejected,1523259
+LIC97055,52,25,Life,4504459,2302641,Paid,Child,1,Natural Death,54,No,0,Rejected,2375717
+LIC53059,69,25,Life,2099054,394126,Paid,Child,2,Accident,6,Yes,0,Approved,1888252
+LIC70268,32,20,Life,3657550,2455514,Paid,Child,9,Natural Death,36,Yes,0,Approved,1925790
+LIC74564,64,30,Life,1750184,1892360,Paid,Spouse,2,Natural Death,7,Yes,0,Rejected,1405821
+LIC16937,39,25,Life,4374482,1187411,Paid,Child,5,Accident,35,No,0,Rejected,3792466
+LIC95164,31,15,Life,8353113,1720357,Paid,Spouse,8,Critical Illness,59,Yes,0,Approved,6642495
+LIC88756,43,15,Life,3473523,2962511,Unpaid,Spouse,3,Accident,7,Yes,0,Pending,3391317
+LIC34903,45,10,Life,8677276,3380922,Paid,Spouse,6,Natural Death,40,Yes,0,Approved,4576522
+LIC27071,40,30,Life,7161383,3749509,Unpaid,Child,4,Natural Death,36,Yes,0,Rejected,3770645
+LIC13754,31,25,Life,8160339,4205479,Paid,Sibling,7,Natural Death,28,Yes,0,Approved,6554723
+LIC36331,41,15,Life,2970742,4538155,Paid,Sibling,10,Natural Death,3,Yes,0,Rejected,1566813
+LIC25050,19,30,Life,2970374,3352198,Paid,Child,3,Natural Death,6,Yes,0,Rejected,2283146
+LIC45476,62,10,Life,7496405,347986,Paid,Spouse,6,Natural Death,41,Yes,0,Approved,3979081
+LIC72477,43,20,Life,7046539,3816001,Unpaid,Child,10,Natural Death,56,Yes,1,Rejected,6165181
+LIC28321,31,30,Life,8859522,2515912,Paid,Parent,9,Accident,28,No,1,Rejected,7680780
+LIC65050,68,30,Life,4309803,2072784,Paid,Spouse,10,Natural Death,35,Yes,0,Approved,2661646
+LIC27304,24,20,Life,5836289,903605,Paid,Sibling,1,Natural Death,35,Yes,1,Rejected,5075837
+LIC31349,20,30,Life,8951063,2422948,Paid,Spouse,3,Natural Death,10,Yes,0,Approved,4995053
+LIC95798,64,10,Life,1234586,1365823,Paid,Sibling,2,Natural Death,22,Yes,0,Rejected,792643
+LIC14769,40,10,Life,6240502,3483372,Paid,Parent,8,Natural Death,18,Yes,0,Approved,4395153
+LIC77819,63,20,Life,5747094,820692,Unpaid,Parent,7,Natural Death,23,No,0,Pending,3675566
+LIC23724,60,25,Life,3300581,478745,Paid,Spouse,2,Critical Illness,47,No,0,Rejected,2288678
+LIC90796,64,15,Life,2861637,4882091,Paid,Spouse,6,Natural Death,57,Yes,1,Pending,1951502
+LIC33905,62,25,Life,3872277,723812,Paid,Spouse,3,Accident,58,Yes,0,Approved,3630460
+LIC29744,35,30,Life,2284504,2982977,Unpaid,Spouse,8,Critical Illness,28,Yes,0,Rejected,1886671
+LIC55124,55,15,Life,3221372,3620118,Paid,Spouse,10,Accident,25,Yes,0,Rejected,3059624
